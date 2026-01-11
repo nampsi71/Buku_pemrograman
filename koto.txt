@@ -1,0 +1,4193 @@
+#Kotoba 2500==>>>>>>>
+
+1. 食べる（たべる） makan  
+2. 飲む（のむ） minum  
+3. 行く（いく） pergi  
+4. 来る（くる） datang  
+5. 見る（みる） melihat  
+6. 聞く（きく） mendengar / bertanya  
+7. 話す（はなす） berbicara  
+8. 読む（よむ） membaca  
+9. 書く（かく） menulis  
+10. 買う（かう） membeli  
+
+11. 売る（うる） menjual  
+12. 使う（つかう） menggunakan  
+13. 作る（つくる） membuat  
+14. 会う（あう） bertemu  
+15. 思う（おもう） berpikir  
+16. 知る（しる） mengetahui  
+17. 分かる（わかる） mengerti  
+18. 住む（すむ） tinggal  
+19. 働く（はたらく） bekerja  
+20. 休む（やすむ） istirahat  
+
+21. 起きる（おきる） bangun  
+22. 寝る（ねる） tidur  
+23. 始める（はじめる） memulai  
+24. 終わる（おわる） selesai  
+25. 開ける（あける） membuka  
+26. 閉める（しめる） menutup  
+27. 入る（はいる） masuk  
+28. 出る（でる） keluar  
+29. 乗る（のる） naik (kendaraan)  
+30. 降りる（おりる） turun (kendaraan)  
+
+31. 歩く（あるく） berjalan  
+32. 走る（はしる） berlari  
+33. 泳ぐ（およぐ） berenang  
+34. 待つ（まつ） menunggu  
+35. 持つ（もつ） membawa / memiliki  
+36. 呼ぶ（よぶ） memanggil  
+37. 教える（おしえる） mengajar / memberi tahu  
+38. 習う（ならう） belajar (dari seseorang)  
+39. 勉強する（べんきょうする） belajar  
+40. 練習する（れんしゅうする） berlatih  
+
+41. 洗う（あらう） mencuci  
+42. 掃除する（そうじする） membersihkan  
+43. 料理する（りょうりする） memasak  
+44. 遊ぶ（あそぶ） bermain  
+45. 歌う（うたう） bernyanyi  
+46. 描く（えがく） menggambar  
+47. 写真（しゃしん） foto  
+48. 映画（えいが） film  
+49. 音楽（おんがく） musik  
+50. 本（ほん） buku  
+
+51. 車（くるま） mobil  
+52. 電車（でんしゃ） kereta  
+53. 駅（えき） stasiun  
+54. 空港（くうこう） bandara  
+55. 道（みち） jalan  
+56. 家（いえ） rumah  
+57. 部屋（へや） kamar  
+58. 学校（がっこう） sekolah  
+59. 会社（かいしゃ） perusahaan  
+60. 店（みせ） toko  
+
+61. 時間（じかん） waktu  
+62. 今日（きょう） hari ini  
+63. 明日（あした） besok  
+64. 昨日（きのう） kemarin  
+65. 朝（あさ） pagi  
+66. 昼（ひる） siang  
+67. 夜（よる） malam  
+68. 今（いま） sekarang  
+69. 前（まえ） sebelum / depan  
+70. 後（あと） setelah / belakang  
+
+71. 上（うえ） atas  
+72. 下（した） bawah  
+73. 左（ひだり） kiri  
+74. 右（みぎ） kanan  
+75. 中（なか） dalam  
+76. 外（そと） luar  
+77. 近い（ちかい） dekat  
+78. 遠い（とおい） jauh  
+79. 大きい（おおきい） besar  
+80. 小さい（ちいさい） kecil  
+
+81. 新しい（あたらしい） baru  
+82. 古い（ふるい） lama  
+83. 早い（はやい） cepat / pagi  
+84. 遅い（おそい） lambat / terlambat  
+85. 高い（たかい） tinggi / mahal  
+86. 安い（やすい） murah  
+87. 長い（ながい） panjang  
+88. 短い（みじかい） pendek  
+89. 強い（つよい） kuat  
+90. 弱い（よわい） lemah  
+
+91. 暑い（あつい） panas (cuaca)  
+92. 寒い（さむい） dingin (cuaca)  
+93. 熱い（あつい） panas (benda)  
+94. 冷たい（つめたい） dingin (benda)  
+95. 面白い（おもしろい） menarik / lucu  
+96. つまらない membosankan  
+97. きれい cantik / bersih  
+98. 汚い（きたない） kotor  
+99. 危ない（あぶない） berbahaya  
+100. 大丈夫（だいじょうぶ） tidak apa‑apa / aman  
+
+101. 便利（べんり） praktis / berguna  
+102. 不便（ふべん） tidak praktis  
+103. 有名（ゆうめい） terkenal  
+104. 静か（しずか） tenang  
+105. 賑やか（にぎやか） ramai  
+106. 暇（ひま） senggang  
+107. 忙しい（いそがしい） sibuk  
+108. 簡単（かんたん） mudah  
+109. 難しい（むずかしい） sulit  
+110. 大切（たいせつ） penting  
+
+111. 大事（だいじ） penting / berharga  
+112. 重要（じゅうよう） penting (formal)  
+113. 同じ（おなじ） sama  
+114. 違う（ちがう） berbeda / salah  
+115. 正しい（ただしい） benar  
+116. 間違い（まちがい） kesalahan  
+117. 速い（はやい） cepat  
+118. 遅れる（おくれる） terlambat  
+119. 忘れる（わすれる） lupa  
+120. 覚える（おぼえる） menghafal / ingat  
+
+121. 思い出す（おもいだす） teringat  
+122. 決める（きめる） memutuskan  
+123. 選ぶ（えらぶ） memilih  
+124. 始まる（はじまる） mulai (intransitif)  
+125. 続ける（つづける） melanjutkan  
+126. 止める（やめる） berhenti / berhenti melakukan  
+127. 止まる（とまる） berhenti (intransitif)  
+128. 変える（かえる） mengubah  
+129. 変わる（かわる） berubah  
+130. 増える（ふえる） bertambah  
+
+131. 減る（へる） berkurang  
+132. 勝つ（かつ） menang  
+133. 負ける（まける） kalah  
+134. 始めて（はじめて） pertama kali  
+135. 例えば（たとえば） misalnya  
+136. もちろん tentu saja  
+137. たぶん mungkin  
+138. きっと pasti  
+139. ぜひ sangat ingin / tolong lakukan  
+140. まだ masih  
+
+141. もう sudah  
+142. すぐ segera  
+143. たくさん banyak  
+144. 少し（すこし） sedikit  
+145. 全部（ぜんぶ） semuanya  
+146. 半分（はんぶん） setengah  
+147. 自分（じぶん） diri sendiri  
+148. 他（ほか） lain  
+149. 皆（みんな） semua orang  
+150. 誰（だれ） siapa  
+
+151. 何（なに） apa  
+152. どこ di mana  
+153. いつ kapan  
+154. どうやって bagaimana caranya  
+155. どうして kenapa  
+156. なぜ mengapa (formal)  
+157. どちら mana (dua pilihan)  
+158. どれ yang mana  
+159. こちら sini  
+160. あちら sana  
+
+161. そちら situ  
+162. どこか suatu tempat  
+163. だれか seseorang  
+164. なにか sesuatu  
+165. どれか salah satu  
+166. もしもし halo (telepon)  
+167. はい ya  
+168. いいえ tidak  
+169. どうぞ silakan  
+170. ありがとう terima kasih  
+
+171. すみません maaf / permisi  
+172. ごめんなさい maaf (lebih personal)  
+173. お願いします mohon  
+174. お疲れ様（おつかれさま） terima kasih atas kerja kerasnya  
+175. おめでとう selamat  
+176. いただきます selamat makan (sebelum makan)  
+177. ごちそうさま selesai makan  
+178. ただいま aku pulang  
+179. おかえり selamat datang kembali  
+180. 行ってきます saya pergi dulu  
+
+181. 行ってらっしゃい hati‑hati di jalan  
+182. 初めまして（はじめまして） salam kenal  
+183. よろしくお願いします mohon bantuannya  
+184. 大好き（だいすき） sangat suka  
+185. 嫌い（きらい） tidak suka  
+186. 楽しい（たのしい） menyenangkan  
+187. 悲しい（かなしい） sedih  
+188. 嬉しい（うれしい） senang  
+189. 怒る（おこる） marah  
+190. 心配（しんぱい） khawatir  
+
+191. 安心（あんしん） lega  
+192. 疲れる（つかれる） lelah  
+193. 痛い（いたい） sakit  
+194. 病気（びょうき） sakit (penyakit)  
+195. 元気（げんき） sehat / semangat  
+196. 危険（きけん） berbahaya  
+197. 安全（あんぜん） aman  
+198. 必要（ひつよう） perlu  
+199. 無理（むり） tidak mungkin / memaksa  
+200. 自由（じゆう） bebas 
+
+201. 家族（かぞく） keluarga  
+202. 友達（ともだち） teman  
+203. 恋人（こいびと） pacar  
+204. 夫（おっと） suami  
+205. 妻（つま） istri  
+206. 子供（こども） anak  
+207. 兄（あに） kakak laki‑laki  
+208. 姉（あね） kakak perempuan  
+209. 弟（おとうと） adik laki‑laki  
+210. 妹（いもうと） adik perempuan  
+
+211. 祖父（そふ） kakek  
+212. 祖母（そぼ） nenek  
+213. 親（おや） orang tua  
+214. 家庭（かてい） rumah tangga  
+215. 夫婦（ふうふ） pasangan suami istri  
+216. 友人（ゆうじん） sahabat  
+217. 同僚（どうりょう） rekan kerja  
+218. 上司（じょうし） atasan  
+219. 部下（ぶか） bawahan  
+220. 客（きゃく） tamu / pelanggan  
+
+221. 店員（てんいん） pegawai toko  
+222. 医者（いしゃ） dokter  
+223. 看護師（かんごし） perawat  
+224. 先生（せんせい） guru  
+225. 学生（がくせい） murid / mahasiswa  
+226. 社長（しゃちょう） direktur  
+227. 警察（けいさつ） polisi  
+228. 消防士（しょうぼうし） pemadam kebakaran  
+229. 運転手（うんてんしゅ） sopir  
+230. 料理人（りょうりにん） koki  
+
+231. 歌手（かしゅ） penyanyi  
+232. 俳優（はいゆう） aktor  
+233. 女優（じょゆう） aktris  
+234. 作家（さっか） penulis  
+235. 画家（がか） pelukis  
+236. 社会（しゃかい） masyarakat  
+237. 世界（せかい） dunia  
+238. 国（くに） negara  
+239. 都市（とし） kota  
+240. 村（むら） desa  
+
+241. 自然（しぜん） alam  
+242. 山（やま） gunung  
+243. 川（かわ） sungai  
+244. 海（うみ） laut  
+245. 空（そら） langit  
+246. 雲（くも） awan  
+247. 雨（あめ） hujan  
+248. 雪（ゆき） salju  
+249. 風（かぜ） angin  
+250. 星（ほし） bintang  
+
+251. 太陽（たいよう） matahari  
+252. 月（つき） bulan  
+253. 花（はな） bunga  
+254. 木（き） pohon  
+255. 森（もり） hutan  
+256. 石（いし） batu  
+257. 土（つち） tanah  
+258. 火（ひ） api  
+259. 水（みず） air  
+260. 光（ひかり） cahaya  
+
+261. 暗い（くらい） gelap  
+262. 明るい（あかるい） terang  
+263. 重い（おもい） berat  
+264. 軽い（かるい） ringan  
+265. 広い（ひろい） luas  
+266. 狭い（せまい） sempit  
+267. 深い（ふかい） dalam  
+268. 浅い（あさい） dangkal  
+269. 丸い（まるい） bulat  
+270. 四角い（しかくい） kotak  
+
+271. 甘い（あまい） manis  
+272. 苦い（にがい） pahit  
+273. 塩辛い（しおからい） asin  
+274. 酸っぱい（すっぱい） asam  
+275. 美味しい（おいしい） enak  
+276. まずい tidak enak  
+277. 高級（こうきゅう） mewah  
+278. 普通（ふつう） biasa  
+279. 特別（とくべつ） spesial  
+280. 新鮮（しんせん） segar  
+
+281. 野菜（やさい） sayuran  
+282. 果物（くだもの） buah  
+283. 肉（にく） daging  
+284. 魚（さかな） ikan  
+285. 米（こめ） beras  
+286. ご飯（ごはん） nasi  
+287. 麺（めん） mie  
+288. 卵（たまご） telur  
+289. 牛乳（ぎゅうにゅう） susu  
+290. 水（みず） air minum  
+
+291. お茶（おちゃ） teh  
+292. コーヒー kopi  
+293. ジュース jus  
+294. 酒（さけ） alkohol  
+295. 朝ご飯（あさごはん） sarapan  
+296. 昼ご飯（ひるごはん） makan siang  
+297. 晩ご飯（ばんごはん） makan malam  
+298. 料理（りょうり） masakan  
+299. 食事（しょくじ） makan (kegiatan)  
+300. 食堂（しょくどう） kantin / ruang makan  
+
+301. 台所（だいどころ） dapur  
+302. 風呂（ふろ） kamar mandi / bak mandi  
+303. トイレ toilet  
+304. 玄関（げんかん） pintu masuk rumah  
+305. 窓（まど） jendela  
+306. 壁（かべ） dinding  
+307. 床（ゆか） lantai  
+308. 天井（てんじょう） langit‑langit  
+309. 屋根（やね） atap  
+310. 庭（にわ） halaman  
+
+311. 椅子（いす） kursi  
+312. 机（つくえ） meja  
+313. ベッド tempat tidur  
+314. 布団（ふとん） futon  
+315. 鏡（かがみ） cermin  
+316. 時計（とけい） jam  
+317. 電気（でんき） listrik / lampu  
+318. 冷蔵庫（れいぞうこ） kulkas  
+319. 洗濯機（せんたくき） mesin cuci  
+320. 掃除機（そうじき） vacuum cleaner  
+
+321. 携帯（けいたい） HP  
+322. スマホ smartphone  
+323. パソコン komputer  
+324. テレビ televisi  
+325. ラジオ radio  
+326. カメラ kamera  
+327. 充電（じゅうでん） isi daya  
+328. 電池（でんち） baterai  
+329. 画面（がめん） layar  
+330. 音（おと） suara  
+
+331. 声（こえ） suara manusia  
+332. 色（いろ） warna  
+333. 赤（あか） merah  
+334. 青（あお） biru  
+335. 黄色（きいろ） kuning  
+336. 緑（みどり） hijau  
+337. 黒（くろ） hitam  
+338. 白（しろ） putih  
+339. 茶色（ちゃいろ） cokelat  
+340. 灰色（はいいろ） abu‑abu  
+
+341. 金色（きんいろ） emas  
+342. 銀色（ぎんいろ） perak  
+343. 服（ふく） pakaian  
+344. シャツ kemeja  
+345. ズボン celana  
+346. 靴（くつ） sepatu  
+347. 帽子（ぼうし） topi  
+348. コート mantel  
+349. 手袋（てぶくろ） sarung tangan  
+350. 眼鏡（めがね） kacamata  
+
+351. 鞄（かばん） tas  
+352. 財布（さいふ） dompet  
+353. 鍵（かぎ） kunci  
+354. 切符（きっぷ） tiket  
+355. 地図（ちず） peta  
+356. 荷物（にもつ） barang bawaan  
+357. 郵便（ゆうびん） pos  
+358. 手紙（てがみ） surat  
+359. 荷物（にもつ） paket  
+360. 住所（じゅうしょ） alamat  
+
+361. 電話番号（でんわばんごう） nomor telepon  
+362. 名前（なまえ） nama  
+363. 年齢（ねんれい） usia  
+364. 性別（せいべつ） jenis kelamin  
+365. 誕生日（たんじょうび） tanggal lahir  
+366. 国籍（こくせき） kewarganegaraan  
+367. 趣味（しゅみ） hobi  
+368. 夢（ゆめ） mimpi  
+369. 目標（もくひょう） tujuan  
+370. 経験（けいけん） pengalaman  
+
+371. 仕事（しごと） pekerjaan  
+372. 給料（きゅうりょう） gaji  
+373. 面接（めんせつ） wawancara  
+374. 会議（かいぎ） rapat  
+375. 資料（しりょう） dokumen  
+376. 報告（ほうこく） laporan  
+377. 予定（よてい） jadwal  
+378. 約束（やくそく） janji  
+379. 締め切り（しめきり） tenggat waktu  
+380. 成功（せいこう） sukses  
+
+381. 失敗（しっぱい） gagal  
+382. 努力（どりょく） usaha  
+383. 準備（じゅんび） persiapan  
+384. 計画（けいかく） rencana  
+385. 説明（せつめい） penjelasan  
+386. 質問（しつもん） pertanyaan  
+387. 答え（こたえ） jawaban  
+388. 意見（いけん） pendapat  
+389. 相談（そうだん） konsultasi  
+390. 連絡（れんらく） menghubungi  
+
+391. 注意（ちゅうい） perhatian / hati‑hati  
+392. 禁止（きんし） larangan  
+393. 許可（きょか） izin  
+394. 必要（ひつよう） perlu  
+395. 可能（かのう） mungkin  
+396. 不可能（ふかのう） tidak mungkin  
+397. 理由（りゆう） alasan  
+398. 結果（けっか） hasil  
+399. 方法（ほうほう） cara  
+400. 問題（もんだい） masalah / soal  
+
+401. 解決（かいけつ） penyelesaian  
+402. 改善（かいぜん） perbaikan  
+403. 発展（はってん） perkembangan  
+404. 成長（せいちょう） pertumbuhan  
+405. 変化（へんか） perubahan  
+406. 影響（えいきょう） pengaruh  
+407. 関係（かんけい） hubungan  
+408. 状態（じょうたい） kondisi  
+409. 状況（じょうきょう） situasi  
+410. 現実（げんじつ） kenyataan  
+
+411. 未来（みらい） masa depan  
+412. 過去（かこ） masa lalu  
+413. 現在（げんざい） saat ini  
+414. 歴史（れきし） sejarah  
+415. 文化（ぶんか） budaya  
+416. 伝統（でんとう） tradisi  
+417. 習慣（しゅうかん） kebiasaan  
+418. 価値（かち） nilai  
+419. 意味（いみ） arti  
+420. 感情（かんじょう） emosi  
+
+421. 愛（あい） cinta  
+422. 恐怖（きょうふ） ketakutan  
+423. 希望（きぼう） harapan  
+424. 勇気（ゆうき） keberanian  
+425. 信頼（しんらい） kepercayaan  
+426. 尊敬（そんけい） rasa hormat  
+427. 感謝（かんしゃ） rasa terima kasih  
+428. 幸せ（しあわせ） kebahagiaan  
+429. 不安（ふあん） cemas  
+430. 緊張（きんちょう） gugup  
+
+431. 驚く（おどろく） terkejut  
+432. 笑う（わらう） tertawa  
+433. 泣く（なく） menangis  
+434. 怒る（おこる） marah  
+435. 喜ぶ（よろこぶ） bergembira  
+436. 悩む（なやむ） bingung / galau  
+437. 心（こころ） hati  
+438. 頭（あたま） kepala  
+439. 顔（かお） wajah  
+440. 目（め） mata  
+
+441. 耳（みみ） telinga  
+442. 鼻（はな） hidung  
+443. 口（くち） mulut  
+444. 歯（は） gigi  
+445. 手（て） tangan  
+446. 指（ゆび） jari  
+447. 足（あし） kaki  
+448. 背中（せなか） punggung  
+449. 体（からだ） tubuh  
+450. 心臓（しんぞう） jantung  
+
+451. 血（ち） darah  
+452. 骨（ほね） tulang  
+453. 病院（びょういん） rumah sakit  
+454. 薬（くすり） obat  
+455. 注射（ちゅうしゃ） suntikan  
+456. 手術（しゅじゅつ） operasi  
+457. 看護（かんご） perawatan  
+458. 健康（けんこう） kesehatan  
+459. 体調（たいちょう） kondisi tubuh  
+460. 熱（ねつ） demam  
+
+461. 咳（せき） batuk  
+462. 風邪（かぜ） masuk angin  
+463. 怪我（けが） luka  
+464. 治る（なおる） sembuh  
+465. 治す（なおす） menyembuhkan  
+466. 痛み（いたみ） rasa sakit  
+467. 眠い（ねむい） mengantuk  
+468. 起こす（おこす） membangunkan  
+469. 寝坊（ねぼう） bangun kesiangan  
+470. 休憩（きゅうけい） istirahat singkat  
+
+471. 運動（うんどう） olahraga  
+472. 走る（はしる） berlari  
+473. 歩く（あるく） berjalan  
+474. 泳ぐ（およぐ） berenang  
+475. 登る（のぼる） mendaki  
+476. 投げる（なげる） melempar  
+477. 打つ（うつ） memukul  
+478. 蹴る（ける） menendang  
+479. 勝負（しょうぶ） pertandingan  
+480. 試合（しあい） pertandingan (olahraga)  
+
+481. 練習（れんしゅう） latihan  
+482. 選手（せんしゅ） atlet  
+483. 監督（かんとく） pelatih  
+484. 観客（かんきゃく） penonton  
+485. 応援（おうえん） dukungan  
+486. 点数（てんすう） skor  
+487. 失点（しってん） kebobolan  
+488. 優勝（ゆうしょう） juara  
+489. 準優勝（じゅんゆうしょう） runner‑up  
+490. 記録（きろく） rekor  
+
+491. 競争（きょうそう） kompetisi  
+492. 力（ちから） kekuatan  
+493. 速さ（はやさ） kecepatan  
+494. 技術（ぎじゅつ） teknik  
+495. 能力（のうりょく） kemampuan  
+496. 才能（さいのう） bakat  
+497. 効果（こうか） efek  
+498. 結果（けっか） hasil  
+499. 成果（せいか） pencapaian  
+500. 達成（たっせい） pencapaian / keberhasilan  
+
+501. 計算（けいさん） perhitungan  
+502. 測る（はかる） mengukur  
+503. 比べる（くらべる） membandingkan  
+504. 調べる（しらべる） memeriksa / mencari tahu  
+505. 分析（ぶんせき） analisis  
+506. 研究（けんきゅう） penelitian  
+507. 発見（はっけん） penemuan  
+508. 発明（はつめい） penemuan (inovasi)  
+509. 理科（りか） ilmu sains  
+510. 科学（かがく） ilmu pengetahuan  
+
+511. 技術（ぎじゅつ） teknologi  
+512. 機械（きかい） mesin  
+513. 装置（そうち） perangkat  
+514. 道具（どうぐ） alat  
+515. 材料（ざいりょう） bahan  
+516. 資源（しげん） sumber daya  
+517. エネルギー energi  
+518. 電力（でんりょく） tenaga listrik  
+519. ガス gas  
+520. 石油（せきゆ） minyak bumi  
+
+521. 工場（こうじょう） pabrik  
+522. 建物（たてもの） bangunan  
+523. 構造（こうぞう） struktur  
+524. 設計（せっけい） desain  
+525. 建設（けんせつ） konstruksi  
+526. 修理（しゅうり） perbaikan  
+527. 点検（てんけん） inspeksi  
+528. 故障（こしょう） kerusakan  
+529. 動く（うごく） bergerak  
+530. 止まる（とまる） berhenti  
+
+531. 開発（かいはつ） pengembangan  
+532. 生産（せいさん） produksi  
+533. 製造（せいぞう） manufaktur  
+534. 出荷（しゅっか） pengiriman barang  
+535. 輸出（ゆしゅつ） ekspor  
+536. 輸入（ゆにゅう） impor  
+537. 貿易（ぼうえき） perdagangan  
+538. 経済（けいざい） ekonomi  
+539. 価格（かかく） harga  
+540. 費用（ひよう） biaya  
+
+541. 支払い（しはらい） pembayaran  
+542. 領収書（りょうしゅうしょ） kwitansi  
+543. 税金（ぜいきん） pajak  
+544. 割引（わりびき） diskon  
+545. 無料（むりょう） gratis  
+546. 有料（ゆうりょう） berbayar  
+547. 売上（うりあげ） penjualan  
+548. 利益（りえき） keuntungan  
+549. 損失（そんしつ） kerugian  
+550. 投資（とうし） investasi  
+
+551. 市場（しじょう） pasar  
+552. 需要（じゅよう） permintaan  
+553. 供給（きょうきゅう） penawaran  
+554. 企業（きぎょう） perusahaan  
+555. 事業（じぎょう） bisnis  
+556. 部門（ぶもん） divisi  
+557. 組織（そしき） organisasi  
+558. 管理（かんり） manajemen  
+559. 責任（せきにん） tanggung jawab  
+560. 権利（けんり） hak  
+
+561. 義務（ぎむ） kewajiban  
+562. 契約（けいやく） kontrak  
+563. 条件（じょうけん） syarat  
+564. 証明（しょうめい） bukti  
+565. 記録（きろく） catatan  
+566. 報告書（ほうこくしょ） laporan tertulis  
+567. 書類（しょるい） dokumen  
+568. 提出（ていしゅつ） pengumpulan (dokumen)  
+569. 申請（しんせい） pengajuan  
+570. 登録（とうろく） pendaftaran  
+
+571. 許可証（きょかしょう） surat izin  
+572. 身分証（みぶんしょう） kartu identitas  
+573. パスポート paspor  
+574. ビザ visa  
+575. 保険（ほけん） asuransi  
+576. 保証（ほしょう） garansi  
+577. 安全性（あんぜんせい） keamanan  
+578. 危険性（きけんせい） risiko  
+579. 事故（じこ） kecelakaan  
+580. 故意（こい） kesengajaan  
+
+581. 注意報（ちゅういほう） peringatan  
+582. 警報（けいほう） alarm / peringatan keras  
+583. 防災（ぼうさい） pencegahan bencana  
+584. 避難（ひなん） evakuasi  
+585. 救助（きゅうじょ） penyelamatan  
+586. 支援（しえん） bantuan  
+587. 救急車（きゅうきゅうしゃ） ambulans  
+588. 消防車（しょうぼうしゃ） mobil pemadam  
+589. 警察署（けいさつしょ） kantor polisi  
+590. 消防署（しょうぼうしょ） kantor pemadam  
+
+591. 市役所（しやくしょ） balai kota  
+592. 区役所（くやくしょ） kantor distrik  
+593. 役所（やくしょ） kantor pemerintahan  
+594. 法律（ほうりつ） hukum  
+595. 規則（きそく） aturan  
+596. 罰金（ばっきん） denda  
+597. 裁判（さいばん） pengadilan  
+598. 弁護士（べんごし） pengacara  
+599. 証人（しょうにん） saksi  
+600. 犯罪（はんざい） kejahatan  
+
+601. 泥棒（どろぼう） pencuri  
+602. 強盗（ごうとう） perampok  
+603. 詐欺（さぎ） penipuan  
+604. 殺人（さつじん） pembunuhan  
+605. 逮捕（たいほ） penangkapan  
+606. 逃走（とうそう） pelarian  
+607. 捜査（そうさ） penyelidikan  
+608. 証拠（しょうこ） bukti  
+609. 容疑者（ようぎしゃ） tersangka  
+610. 被害者（ひがいしゃ） korban  
+
+611. 加害者（かがいしゃ） pelaku  
+612. 犯人（はんにん） pelaku kejahatan  
+613. 現場（げんば） tempat kejadian  
+614. 目撃者（もくげきしゃ） saksi mata  
+615. 防犯（ぼうはん） pencegahan kejahatan  
+616. 警備（けいび） penjagaan  
+617. 見張る（みはる） mengawasi  
+618. 守る（まもる） melindungi  
+619. 危険（きけん） bahaya  
+620. 注意（ちゅうい） peringatan  
+
+621. 事故（じこ） kecelakaan  
+622. 故障（こしょう） kerusakan  
+623. 故障する（こしょうする） rusak  
+624. 壊れる（こわれる） rusak (intransitif)  
+625. 壊す（こわす） merusak (transitif)  
+626. 落とす（おとす） menjatuhkan  
+627. 落ちる（おちる） jatuh  
+628. 破れる（やぶれる） robek  
+629. 破る（やぶる） merobek  
+630. 汚れる（よごれる） kotor  
+
+631. 汚す（よごす） mengotori  
+632. 無くす（なくす） kehilangan  
+633. 見つける（みつける） menemukan  
+634. 見つかる（みつかる） ketemu  
+635. 忘れ物（わすれもの） barang tertinggal  
+636. 迷う（まよう） tersesat / bingung  
+637. 道に迷う（みちにまよう） tersesat di jalan  
+638. 案内（あんない） panduan  
+639. 案内する（あんないする） memandu  
+640. 地図（ちず） peta  
+
+641. 方向（ほうこう） arah  
+642. 北（きた） utara  
+643. 南（みなみ） selatan  
+644. 東（ひがし） timur  
+645. 西（にし） barat  
+646. 入口（いりぐち） pintu masuk  
+647. 出口（でぐち） pintu keluar  
+648. 通路（つうろ） lorong  
+649. 階段（かいだん） tangga  
+650. エレベーター lift  
+
+651. エスカレーター eskalator  
+652. 横断歩道（おうだんほどう） zebra cross  
+653. 信号（しんごう） lampu lalu lintas  
+654. 交差点（こうさてん） perempatan  
+655. 道路（どうろ） jalan raya  
+656. 交通（こうつう） lalu lintas  
+657. 渋滞（じゅうたい） macet  
+658. 運転（うんてん） mengemudi  
+659. 運転する（うんてんする） menyetir  
+660. 速度（そくど） kecepatan  
+
+661. 事故（じこ） kecelakaan  
+662. 安全運転（あんぜんうんてん） berkendara aman  
+663. 免許（めんきょ） SIM  
+664. ガソリン bensin  
+665. タイヤ ban  
+666. 整備（せいび） servis kendaraan  
+667. 点検（てんけん） pengecekan  
+668. 修理（しゅうり） perbaikan  
+669. 駐車（ちゅうしゃ） parkir  
+670. 駐車場（ちゅうしゃじょう） tempat parkir  
+
+671. 出発（しゅっぱつ） keberangkatan  
+672. 到着（とうちゃく） kedatangan  
+673. 旅行（りょこう） perjalanan  
+674. 観光（かんこう） wisata  
+675. 観光地（かんこうち） tempat wisata  
+676. 予約（よやく） reservasi  
+677. 宿泊（しゅくはく） menginap  
+678. ホテル hotel  
+679. 旅館（りょかん） penginapan tradisional  
+680. 温泉（おんせん） pemandian air panas  
+
+681. 切符（きっぷ） tiket  
+682. 乗車（じょうしゃ） naik kendaraan  
+683. 降車（こうしゃ） turun kendaraan  
+684. 乗り換え（のりかえ） pindah kendaraan  
+685. 時刻表（じこくひょう） jadwal transportasi  
+686. 便（びん） penerbangan / jadwal  
+687. 飛行機（ひこうき） pesawat  
+688. 船（ふね） kapal  
+689. バス bus  
+690. タクシー taksi  
+
+691. 自転車（じてんしゃ） sepeda  
+692. 徒歩（とほ） berjalan kaki  
+693. 旅（たび） perjalanan (puitis)  
+694. 道中（どうちゅう） perjalanan di jalan  
+695. 出張（しゅっちょう） perjalanan dinas  
+696. 帰省（きせい） pulang kampung  
+697. 海外（かいがい） luar negeri  
+698. 国内（こくない） dalam negeri  
+699. 地元（じもと） kampung halaman  
+700. 外国（がいこく） negara asing  
+
+701. 外国人（がいこくじん） orang asing  
+702. 日本人（にほんじん） orang Jepang  
+703. 住民（じゅうみん） penduduk  
+704. 市民（しみん） warga kota  
+705. 国民（こくみん） warga negara  
+706. 観光客（かんこうきゃく） turis  
+707. 留学生（りゅうがくせい） pelajar asing  
+708. 旅行者（りょこうしゃ） pelancong  
+709. 参加者（さんかしゃ） peserta  
+710. 主人公（しゅじんこう） tokoh utama  
+
+711. 相手（あいて） lawan / pasangan bicara  
+712. 仲間（なかま） teman satu kelompok  
+713. 知り合い（しりあい） kenalan  
+714. 他人（たにん） orang lain  
+715. 自分自身（じぶんじしん） diri sendiri  
+716. 大人（おとな） orang dewasa  
+717. 子供（こども） anak  
+718. 若者（わかもの） anak muda  
+719. 高齢者（こうれいしゃ） lansia  
+720. 男性（だんせい） laki‑laki  
+
+721. 女性（じょせい） perempuan  
+722. 夫婦（ふうふ） pasangan suami istri  
+723. 親友（しんゆう） sahabat dekat  
+724. 仲良し（なかよし） akrab  
+725. 恋愛（れんあい） percintaan  
+726. 結婚（けっこん） pernikahan  
+727. 離婚（りこん） perceraian  
+728. 家庭（かてい） keluarga  
+729. 子育て（こそだて） membesarkan anak  
+730. 教育（きょういく） pendidikan  
+
+731. 学校（がっこう） sekolah  
+732. 小学校（しょうがっこう） SD  
+733. 中学校（ちゅうがっこう） SMP  
+734. 高校（こうこう） SMA  
+735. 大学（だいがく） universitas  
+736. 専門学校（せんもんがっこう） sekolah kejuruan  
+737. 授業（じゅぎょう） pelajaran  
+738. 宿題（しゅくだい） PR  
+739. 試験（しけん） ujian  
+740. 成績（せいせき） nilai  
+
+741. 合格（ごうかく） lulus  
+742. 不合格（ふごうかく） tidak lulus  
+743. 卒業（そつぎょう） kelulusan  
+744. 入学（にゅうがく） masuk sekolah  
+745. 研究室（けんきゅうしつ） laboratorium  
+746. 文学（ぶんがく） sastra  
+747. 数学（すうがく） matematika  
+748. 物理（ぶつり） fisika  
+749. 化学（かがく） kimia  
+750. 生物（せいぶつ） biologi  
+
+751. 地理（ちり） geografi  
+752. 歴史（れきし） sejarah  
+753. 芸術（げいじゅつ） seni  
+754. 音楽（おんがく） musik  
+755. 美術（びじゅつ） seni rupa  
+756. 体育（たいいく） olahraga  
+757. 部活（ぶかつ） klub sekolah  
+758. 先輩（せんぱい） senior  
+759. 後輩（こうはい） junior  
+760. 先生（せんせい） guru  
+
+761. 教師（きょうし） pengajar  
+762. 生徒（せいと） murid  
+763. 学者（がくしゃ） ilmuwan  
+764. 研究者（けんきゅうしゃ） peneliti  
+765. 発表（はっぴょう） presentasi  
+766. 説明（せつめい） penjelasan  
+767. 質問（しつもん） pertanyaan  
+768. 回答（かいとう） jawaban  
+769. 議論（ぎろん） diskusi  
+770. 理解（りかい） pemahaman  
+
+771. 暗記（あんき） hafalan  
+772. 練習（れんしゅう） latihan  
+773. 努力（どりょく） usaha  
+774. 集中（しゅうちゅう） konsentrasi  
+775. 注意力（ちゅういりょく） fokus  
+776. 能力（のうりょく） kemampuan  
+777. 才能（さいのう） bakat  
+778. 天才（てんさい） jenius  
+779. 成長（せいちょう） perkembangan  
+780. 発達（はったつ） pertumbuhan  
+
+781. 目標（もくひょう） tujuan  
+782. 計画（けいかく） rencana  
+783. 準備（じゅんび） persiapan  
+784. 実験（じっけん） eksperimen  
+785. 結果（けっか） hasil  
+786. 成功（せいこう） sukses  
+787. 失敗（しっぱい） gagal  
+788. 改善（かいぜん） perbaikan  
+789. 挑戦（ちょうせん） tantangan  
+790. 続ける（つづける） melanjutkan  
+
+791. 諦める（あきらめる） menyerah  
+792. 頑張る（がんばる） berusaha keras  
+793. 励ます（はげます） menyemangati  
+794. 応援（おうえん） dukungan  
+795. 助ける（たすける） membantu  
+796. 支える（ささえる） menopang  
+797. 守る（まもる） melindungi  
+798. 導く（みちびく） membimbing  
+799. 教える（おしえる） mengajar  
+800. 学ぶ（まなぶ） belajar (lebih formal & mendalam)  
+
+801. 説得（せっとく） meyakinkan  
+802. 納得（なっとく） memahami & menerima  
+803. 同意（どうい） persetujuan  
+804. 反対（はんたい） penolakan  
+805. 賛成（さんせい） setuju  
+806. 主張（しゅちょう） pendapat / klaim  
+807. 議論（ぎろん） debat  
+808. 交渉（こうしょう） negosiasi  
+809. 合意（ごうい） kesepakatan  
+810. 契約（けいやく） kontrak  
+
+811. 条約（じょうやく） perjanjian  
+812. 規制（きせい） regulasi  
+813. 制限（せいげん） batasan  
+814. 許可（きょか） izin  
+815. 禁止（きんし） larangan  
+816. 義務（ぎむ） kewajiban  
+817. 権利（けんり） hak  
+818. 責任（せきにん） tanggung jawab  
+819. 判断（はんだん） keputusan / penilaian  
+820. 評価（ひょうか） evaluasi  
+
+821. 批判（ひはん） kritik  
+822. 指摘（してき） menunjuk / mengoreksi  
+823. 説明（せつめい） penjelasan  
+824. 解釈（かいしゃく） interpretasi  
+825. 表現（ひょうげん） ekspresi  
+826. 言葉（ことば） kata  
+827. 文（ぶん） kalimat  
+828. 文法（ぶんぽう） tata bahasa  
+829. 発音（はつおん） pengucapan  
+830. 翻訳（ほんやく） terjemahan  
+
+831. 通訳（つうやく） penerjemah lisan  
+832. 語彙（ごい） kosakata  
+833. 辞書（じしょ） kamus  
+834. 意味（いみ） arti  
+835. 定義（ていぎ） definisi  
+836. 例（れい） contoh  
+837. 表（ひょう） tabel  
+838. 図（ず） diagram  
+839. 資料（しりょう） materi  
+840. 情報（じょうほう） informasi  
+
+841. 知識（ちしき） pengetahuan  
+842. 理論（りろん） teori  
+843. 実践（じっせん） praktik  
+844. 応用（おうよう） penerapan  
+845. 基本（きほん） dasar  
+846. 応援（おうえん） dukungan  
+847. 助言（じょげん） nasihat  
+848. 提案（ていあん） saran  
+849. 要求（ようきゅう） permintaan  
+850. 依頼（いらい） permohonan  
+
+851. 報告（ほうこく） laporan  
+852. 連絡（れんらく） menghubungi  
+853. 相談（そうだん） konsultasi  
+854. 伝える（つたえる） menyampaikan  
+855. 届ける（とどける） mengirim / melaporkan  
+856. 届く（とどく） sampai  
+857. 受け取る（うけとる） menerima  
+858. 渡す（わたす） menyerahkan  
+859. 交換（こうかん） pertukaran  
+860. 共有（きょうゆう） berbagi  
+
+861. 記録（きろく） catatan  
+862. 保存（ほぞん） penyimpanan  
+863. 削除（さくじょ） penghapusan  
+864. 編集（へんしゅう） penyuntingan  
+865. 作成（さくせい） pembuatan  
+866. 更新（こうしん） pembaruan  
+867. 変更（へんこう） perubahan  
+868. 選択（せんたく） pilihan  
+869. 決定（けってい） keputusan  
+870. 実行（じっこう） menjalankan  
+
+871. 停止（ていし） menghentikan  
+872. 再開（さいかい） melanjutkan kembali  
+873. 開始（かいし） mulai  
+874. 終了（しゅうりょう） selesai  
+875. 追加（ついか） menambah  
+876. 削減（さくげん） pengurangan  
+877. 拡大（かくだい） memperbesar  
+878. 縮小（しゅくしょう） memperkecil  
+879. 移動（いどう） memindahkan  
+880. 変更（へんこう） mengubah  
+
+881. 選ぶ（えらぶ） memilih  
+882. 並べる（ならべる） menyusun  
+883. 並ぶ（ならぶ） berbaris  
+884. 分ける（わける） membagi  
+885. 分かれる（わかれる） terbagi  
+886. 集める（あつめる） mengumpulkan  
+887. 集まる（あつまる） berkumpul  
+888. 増やす（ふやす） menambah  
+889. 減らす（へらす） mengurangi  
+890. 続く（つづく） berlanjut  
+
+891. 終わる（おわる） selesai  
+892. 始まる（はじまる） dimulai  
+893. 起こる（おこる） terjadi  
+894. 起こす（おこす） menyebabkan  
+895. 生じる（しょうじる） muncul / terjadi  
+896. 発生（はっせい） kejadian  
+897. 影響（えいきょう） pengaruh  
+898. 効果（こうか） efek  
+899. 作用（さよう） aksi / pengaruh  
+900. 結果（けっか） hasil  
+
+901. 原因（げんいん） penyebab  
+902. 理由（りゆう） alasan  
+903. 要因（よういん） faktor  
+904. 背景（はいけい） latar belakang  
+905. 状況（じょうきょう） situasi  
+906. 状態（じょうたい） kondisi  
+907. 現象（げんしょう） fenomena  
+908. 事実（じじつ） fakta  
+909. 真実（しんじつ） kebenaran  
+910. 嘘（うそ） kebohongan  
+
+911. 誤解（ごかい） kesalahpahaman  
+912. 混乱（こんらん） kekacauan  
+913. 影響（えいきょう） pengaruh  
+914. 効果（こうか） efek  
+915. 作用（さよう） aksi / pengaruh  
+916. 反応（はんのう） reaksi  
+917. 対応（たいおう） penanganan  
+918. 解決（かいけつ） penyelesaian  
+919. 改善（かいぜん） perbaikan  
+920. 修正（しゅうせい） koreksi  
+
+921. 調整（ちょうせい） penyesuaian  
+922. 変更（へんこう） perubahan  
+923. 追加（ついか） penambahan  
+924. 削除（さくじょ） penghapusan  
+925. 選択（せんたく） pilihan  
+926. 決定（けってい） keputusan  
+927. 判断（はんだん） penilaian  
+928. 計画（けいかく） rencana  
+929. 目標（もくひょう） tujuan  
+930. 方針（ほうしん） kebijakan  
+
+931. 方法（ほうほう） cara  
+932. 手段（しゅだん） metode  
+933. 技術（ぎじゅつ） teknik  
+934. 能力（のうりょく） kemampuan  
+935. 才能（さいのう） bakat  
+936. 資質（ししつ） kualitas  
+937. 特徴（とくちょう） ciri khas  
+938. 性格（せいかく） kepribadian  
+939. 態度（たいど） sikap  
+940. 行動（こうどう） tindakan  
+
+941. 習慣（しゅうかん） kebiasaan  
+942. 生活（せいかつ） kehidupan sehari‑hari  
+943. 日常（にちじょう） rutinitas  
+944. 予定（よてい） jadwal  
+945. 計画（けいかく） rencana  
+946. 準備（じゅんび） persiapan  
+947. 実行（じっこう） pelaksanaan  
+948. 完了（かんりょう） selesai  
+949. 継続（けいぞく） berkelanjutan  
+950. 中止（ちゅうし） pembatalan  
+
+951. 停止（ていし） penghentian  
+952. 再開（さいかい） melanjutkan kembali  
+953. 開始（かいし） mulai  
+954. 終了（しゅうりょう） selesai  
+955. 進歩（しんぽ） kemajuan  
+956. 発展（はってん） perkembangan  
+957. 成長（せいちょう） pertumbuhan  
+958. 向上（こうじょう） peningkatan  
+959. 低下（ていか） penurunan  
+960. 変化（へんか） perubahan  
+
+961. 安定（あんてい） stabilitas  
+962. 不安定（ふあんてい） tidak stabil  
+963. 危険（きけん） bahaya  
+964. 安全（あんぜん） aman  
+965. 平和（へいわ） damai  
+966. 戦争（せんそう） perang  
+967. 対立（たいりつ） konflik  
+968. 競争（きょうそう） persaingan  
+969. 協力（きょうりょく） kerja sama  
+970. 団結（だんけつ） persatuan  
+
+971. 支援（しえん） bantuan  
+972. 援助（えんじょ） pertolongan  
+973. 救助（きゅうじょ） penyelamatan  
+974. 保護（ほご） perlindungan  
+975. 管理（かんり） pengelolaan  
+976. 統一（とういつ） penyatuan  
+977. 分離（ぶんり） pemisahan  
+978. 結合（けつごう） penggabungan  
+979. 分析（ぶんせき） analisis  
+980. 評価（ひょうか） evaluasi  
+
+981. 調査（ちょうさ） penyelidikan  
+982. 研究（けんきゅう） penelitian  
+983. 実験（じっけん） eksperimen  
+984. 発見（はっけん） penemuan  
+985. 発明（はつめい） inovasi  
+986. 理論（りろん） teori  
+987. 仮説（かせつ） hipotesis  
+988. 証明（しょうめい） pembuktian  
+989. 結論（けつろん） kesimpulan  
+990. 参考（さんこう） referensi  
+
+991. 資料（しりょう） data / materi  
+992. 情報（じょうほう） informasi  
+993. 知識（ちしき） pengetahuan  
+994. 知恵（ちえ） kebijaksanaan  
+995. 学問（がくもん） ilmu pengetahuan  
+996. 教養（きょうよう） wawasan  
+997. 才能（さいのう） bakat  
+998. 能力（のうりょく） kemampuan  
+999. 天才（てんさい） jenius  
+1000. 名人（めいじん） ahli / master  
+
+1001. 目的（もくてき） tujuan  
+1002. 意図（いと） maksud  
+1003. 狙い（ねらい） sasaran  
+1004. 方針（ほうしん） kebijakan  
+1005. 計画（けいかく） rencana  
+1006. 戦略（せんりゃく） strategi  
+1007. 戦術（せんじゅつ） taktik  
+1008. 方法（ほうほう） metode  
+1009. 手段（しゅだん） cara  
+1010. 道具（どうぐ） alat  
+
+1011. 材料（ざいりょう） bahan  
+1012. 資源（しげん） sumber daya  
+1013. 能力（のうりょく） kemampuan  
+1014. 才能（さいのう） bakat  
+1015. 技術（ぎじゅつ） teknik  
+1016. 知識（ちしき） pengetahuan  
+1017. 経験（けいけん） pengalaman  
+1018. 情報（じょうほう） informasi  
+1019. データ data  
+1020. 証拠（しょうこ） bukti  
+
+1021. 記録（きろく） catatan  
+1022. 文書（ぶんしょ） dokumen  
+1023. 書類（しょるい） berkas  
+1024. 報告書（ほうこくしょ） laporan  
+1025. 申請書（しんせいしょ） formulir pengajuan  
+1026. 契約書（けいやくしょ） kontrak tertulis  
+1027. 証明書（しょうめいしょ） sertifikat  
+1028. 身分証（みぶんしょう） kartu identitas  
+1029. 許可証（きょかしょう） surat izin  
+1030. 領収書（りょうしゅうしょ） kwitansi  
+
+1031. 受付（うけつけ） resepsionis  
+1032. 案内（あんない） informasi / panduan  
+1033. 説明（せつめい） penjelasan  
+1034. 注意（ちゅうい） peringatan  
+1035. 指示（しじ） instruksi  
+1036. 命令（めいれい） perintah  
+1037. 要求（ようきゅう） tuntutan  
+1038. 依頼（いらい） permintaan  
+1039. 提案（ていあん） saran  
+1040. 助言（じょげん） nasihat  
+
+1041. 相談（そうだん） konsultasi  
+1042. 連絡（れんらく） menghubungi  
+1043. 報告（ほうこく） melapor  
+1044. 通知（つうち） pemberitahuan  
+1045. 発表（はっぴょう） pengumuman  
+1046. 宣言（せんげん） deklarasi  
+1047. 主張（しゅちょう） klaim  
+1048. 議論（ぎろん） diskusi  
+1049. 反論（はんろん） bantahan  
+1050. 説得（せっとく） meyakinkan  
+
+1051. 同意（どうい） persetujuan  
+1052. 賛成（さんせい） setuju  
+1053. 反対（はんたい） menolak  
+1054. 批判（ひはん） kritik  
+1055. 評価（ひょうか） evaluasi  
+1056. 判断（はんだん） penilaian  
+1057. 解釈（かいしゃく） interpretasi  
+1058. 誤解（ごかい） salah paham  
+1059. 混乱（こんらん） kebingungan  
+1060. 納得（なっとく） memahami & menerima  
+
+1061. 記憶（きおく） ingatan  
+1062. 思い出（おもいで） kenangan  
+1063. 想像（そうぞう） imajinasi  
+1064. 予想（よそう） prediksi  
+1065. 期待（きたい） harapan  
+1066. 希望（きぼう） keinginan / harapan  
+1067. 願い（ねがい） permohonan  
+1068. 夢（ゆめ） mimpi  
+1069. 現実（げんじつ） kenyataan  
+1070. 幻（まぼろし） ilusi  
+
+1071. 感情（かんじょう） emosi  
+1072. 気持ち（きもち） perasaan  
+1073. 喜び（よろこび） kegembiraan  
+1074. 悲しみ（かなしみ） kesedihan  
+1075. 怒り（いかり） kemarahan  
+1076. 恐怖（きょうふ） ketakutan  
+1077. 不安（ふあん） kecemasan  
+1078. 安心（あんしん） rasa lega  
+1079. 緊張（きんちょう） gugup  
+1080. 驚き（おどろき） keterkejutan  
+
+1081. 愛情（あいじょう） kasih sayang  
+1082. 憎しみ（にくしみ） kebencian  
+1083. 嫉妬（しっと） cemburu  
+1084. 尊敬（そんけい） rasa hormat  
+1085. 信頼（しんらい） kepercayaan  
+1086. 誠実（せいじつ） ketulusan  
+1087. 正直（しょうじき） kejujuran  
+1088. 勇気（ゆうき） keberanian  
+1089. 忍耐（にんたい） kesabaran  
+1090. 努力（どりょく） usaha  
+
+1091. 決意（けつい） tekad  
+1092. 意志（いし） kemauan  
+1093. 集中（しゅうちゅう） fokus  
+1094. 注意力（ちゅういりょく） daya perhatian  
+1095. 判断力（はんだんりょく） kemampuan menilai  
+1096. 想像力（そうぞうりょく） daya imajinasi  
+1097. 記憶力（きおくりょく） daya ingat  
+1098. 行動力（こうどうりょく） kemampuan bertindak  
+1099. 協調性（きょうちょうせい） kemampuan bekerja sama  
+1100. 主体性（しゅたいせい） kemandirian  
+
+1101. 判断（はんだん） penilaian  
+1102. 分析（ぶんせき） analisis  
+1103. 解決（かいけつ） penyelesaian  
+1104. 対策（たいさく） langkah pencegahan  
+1105. 改善（かいぜん） perbaikan  
+1106. 調整（ちょうせい） penyesuaian  
+1107. 修正（しゅうせい） koreksi  
+1108. 変更（へんこう） perubahan  
+1109. 追加（ついか） penambahan  
+1110. 削除（さくじょ） penghapusan  
+
+1111. 選択（せんたく） pilihan  
+1112. 決定（けってい） keputusan  
+1113. 計画（けいかく） rencana  
+1114. 目標（もくひょう） target  
+1115. 方針（ほうしん） kebijakan  
+1116. 目的（もくてき） tujuan  
+1117. 意図（いと） maksud  
+1118. 戦略（せんりゃく） strategi  
+1119. 戦術（せんじゅつ） taktik  
+1120. 方法（ほうほう） metode  
+
+1121. 手段（しゅだん） cara  
+1122. 技術（ぎじゅつ） teknik  
+1123. 能力（のうりょく） kemampuan  
+1124. 才能（さいのう） bakat  
+1125. 資質（ししつ） kualitas  
+1126. 特徴（とくちょう） ciri khas  
+1127. 性格（せいかく） kepribadian  
+1128. 態度（たいど） sikap  
+1129. 行動（こうどう） tindakan  
+1130. 習慣（しゅうかん） kebiasaan  
+
+1131. 生活（せいかつ） kehidupan  
+1132. 日常（にちじょう） keseharian  
+1133. 予定（よてい） jadwal  
+1134. 準備（じゅんび） persiapan  
+1135. 実行（じっこう） pelaksanaan  
+1136. 完了（かんりょう） selesai  
+1137. 継続（けいぞく） berkelanjutan  
+1138. 中止（ちゅうし） pembatalan  
+1139. 停止（ていし） penghentian  
+1140. 再開（さいかい） melanjutkan kembali  
+
+1141. 開始（かいし） mulai  
+1142. 終了（しゅうりょう） selesai  
+1143. 進歩（しんぽ） kemajuan  
+1144. 発展（はってん） perkembangan  
+1145. 成長（せいちょう） pertumbuhan  
+1146. 向上（こうじょう） peningkatan  
+1147. 低下（ていか） penurunan  
+1148. 変化（へんか） perubahan  
+1149. 安定（あんてい） stabilitas  
+1150. 不安定（ふあんてい） tidak stabil  
+
+1151. 危険（きけん） bahaya  
+1152. 安全（あんぜん） aman  
+1153. 平和（へいわ） damai  
+1154. 戦争（せんそう） perang  
+1155. 対立（たいりつ） konflik  
+1156. 競争（きょうそう） persaingan  
+1157. 協力（きょうりょく） kerja sama  
+1158. 団結（だんけつ） persatuan  
+1159. 支援（しえん） bantuan  
+1160. 援助（えんじょ） pertolongan  
+
+1161. 救助（きゅうじょ） penyelamatan  
+1162. 保護（ほご） perlindungan  
+1163. 管理（かんり） pengelolaan  
+1164. 統一（とういつ） penyatuan  
+1165. 分離（ぶんり） pemisahan  
+1166. 結合（けつごう） penggabungan  
+1167. 調査（ちょうさ） penyelidikan  
+1168. 研究（けんきゅう） penelitian  
+1169. 実験（じっけん） eksperimen  
+1170. 発見（はっけん） penemuan  
+
+1171. 発明（はつめい） inovasi  
+1172. 理論（りろん） teori  
+1173. 仮説（かせつ） hipotesis  
+1174. 証明（しょうめい） pembuktian  
+1175. 結論（けつろん） kesimpulan  
+1176. 参考（さんこう） referensi  
+1177. 資料（しりょう） materi  
+1178. 情報（じょうほう） informasi  
+1179. 知識（ちしき） pengetahuan  
+1180. 知恵（ちえ） kebijaksanaan  
+
+1181. 教養（きょうよう） wawasan  
+1182. 学問（がくもん） ilmu pengetahuan  
+1183. 学者（がくしゃ） ilmuwan  
+1184. 研究者（けんきゅうしゃ） peneliti  
+1185. 専門家（せんもんか） ahli  
+1186. 技術者（ぎじゅつしゃ） teknisi  
+1187. 医師（いし） dokter  
+1188. 看護師（かんごし） perawat  
+1189. 教師（きょうし） pengajar  
+1190. 先生（せんせい） guru  
+
+1191. 生徒（せいと） murid  
+1192. 学生（がくせい） pelajar  
+1193. 先輩（せんぱい） senior  
+1194. 後輩（こうはい） junior  
+1195. 同僚（どうりょう） rekan kerja  
+1196. 上司（じょうし） atasan  
+1197. 部下（ぶか） bawahan  
+1198. 社長（しゃちょう） direktur  
+1199. 社員（しゃいん） karyawan  
+1200. 係（かかり） petugas / penanggung jawab  
+
+1201. 会議（かいぎ） rapat  
+1202. 打ち合わせ（うちあわせ） pertemuan persiapan  
+1203. 面接（めんせつ） wawancara  
+1204. 商談（しょうだん） negosiasi bisnis  
+1205. 契約（けいやく） kontrak  
+1206. 取引（とりひき） transaksi  
+1207. 売買（ばいばい） jual beli  
+1208. 仕入れ（しいれ） pembelian stok  
+1209. 在庫（ざいこ） persediaan  
+1210. 発注（はっちゅう） pemesanan  
+
+1211. 納品（のうひん） pengiriman barang  
+1212. 請求（せいきゅう） penagihan  
+1213. 支払い（しはらい） pembayaran  
+1214. 経費（けいひ） biaya operasional  
+1215. 予算（よさん） anggaran  
+1216. 決算（けっさん） laporan keuangan  
+1217. 利益（りえき） keuntungan  
+1218. 損失（そんしつ） kerugian  
+1219. 売上（うりあげ） penjualan  
+1220. 成果（せいか） hasil kerja  
+
+1221. 評価（ひょうか） evaluasi  
+1222. 昇進（しょうしん） kenaikan jabatan  
+1223. 昇給（しょうきゅう） kenaikan gaji  
+1224. 退職（たいしょく） pensiun / resign  
+1225. 解雇（かいこ） pemecatan  
+1226. 勤務（きんむ） bekerja (status kerja)  
+1227. 出勤（しゅっきん） masuk kerja  
+1228. 退勤（たいきん） pulang kerja  
+1229. 残業（ざんぎょう） lembur  
+1230. 休暇（きゅうか） libur kerja  
+
+1231. 有給（ゆうきゅう） cuti berbayar  
+1232. 無断欠勤（むだんけっきん） bolos tanpa izin  
+1233. 職場（しょくば） tempat kerja  
+1234. 部署（ぶしょ） divisi  
+1235. 役職（やくしょく） jabatan  
+1236. 同僚（どうりょう） rekan kerja  
+1237. 上司（じょうし） atasan  
+1238. 部下（ぶか） bawahan  
+1239. 先輩（せんぱい） senior  
+1240. 後輩（こうはい） junior  
+
+1241. 企画（きかく） perencanaan  
+1242. 開発（かいはつ） pengembangan  
+1243. 設計（せっけい） desain  
+1244. 製造（せいぞう） produksi  
+1245. 品質（ひんしつ） kualitas  
+1246. 点検（てんけん） inspeksi  
+1247. 修理（しゅうり） perbaikan  
+1248. 故障（こしょう） kerusakan  
+1249. 稼働（かどう） beroperasi  
+1250. 停止（ていし） berhenti  
+
+1251. 物流（ぶつりゅう） logistik  
+1252. 配送（はいそう） pengiriman  
+1253. 輸送（ゆそう） transportasi barang  
+1254. 輸出（ゆしゅつ） ekspor  
+1255. 輸入（ゆにゅう） impor  
+1256. 貿易（ぼうえき） perdagangan internasional  
+1257. 市場（しじょう） pasar  
+1258. 需要（じゅよう） permintaan  
+1259. 供給（きょうきゅう） penawaran  
+1260. 価格（かかく） harga  
+
+1261. 競争（きょうそう） persaingan  
+1262. 宣伝（せんでん） promosi  
+1263. 広告（こうこく） iklan  
+1264. 営業（えいぎょう） marketing / sales  
+1265. 顧客（こきゃく） pelanggan  
+1266. 消費者（しょうひしゃ） konsumen  
+1267. 満足（まんぞく） kepuasan  
+1268. 不満（ふまん） ketidakpuasan  
+1269. クレーム komplain  
+1270. 対応（たいおう） penanganan  
+
+1271. 改良（かいりょう） peningkatan kualitas  
+1272. 新商品（しんしょうひん） produk baru  
+1273. 発売（はつばい） peluncuran produk  
+1274. 人気（にんき） populer  
+1275. 売れ行き（うれゆき） penjualan (laju)  
+1276. 在庫切れ（ざいこぎれ） stok habis  
+1277. 再入荷（さいにゅうか） restock  
+1278. 注目（ちゅうもく） perhatian publik  
+1279. 話題（わだい） topik hangat  
+1280. 評判（ひょうばん） reputasi  
+
+1281. 信用（しんよう） kepercayaan  
+1282. 信頼（しんらい） kepercayaan (lebih kuat)  
+1283. 誠実（せいじつ） ketulusan  
+1284. 正確（せいかく） akurat  
+1285. 迅速（じんそく） cepat & sigap  
+1286. 丁寧（ていねい） sopan / teliti  
+1287. 簡潔（かんけつ） ringkas  
+1288. 明確（めいかく） jelas  
+1289. 適切（てきせつ） tepat  
+1290. 不適切（ふてきせつ） tidak tepat  
+
+1291. 重要（じゅうよう） penting  
+1292. 必要（ひつよう） perlu  
+1293. 不要（ふよう） tidak perlu  
+1294. 有効（ゆうこう） efektif  
+1295. 無効（むこう） tidak berlaku  
+1296. 可能（かのう） mungkin  
+1297. 不可能（ふかのう） tidak mungkin  
+1298. 適当（てきとう） sesuai / asal-asalan (konteks)  
+1299. 不十分（ふじゅうぶん） tidak cukup  
+1300. 完璧（かんぺき） sempurna  
+
+1301. 完全（かんぜん） sempurna  
+1302. 不完全（ふかんぜん） tidak sempurna  
+1303. 正確（せいかく） akurat  
+1304. 不正確（ふせいかく） tidak akurat  
+1305. 明確（めいかく） jelas  
+1306. 不明（ふめい） tidak jelas  
+1307. 具体的（ぐたいてき） konkret  
+1308. 抽象的（ちゅうしょうてき） abstrak  
+1309. 複雑（ふくざつ） rumit  
+1310. 単純（たんじゅん） sederhana  
+
+1311. 豊富（ほうふ） melimpah  
+1312. 不足（ふそく） kurang  
+1313. 適切（てきせつ） tepat  
+1314. 不適切（ふてきせつ） tidak tepat  
+1315. 有名（ゆうめい） terkenal  
+1316. 無名（むめい） tidak terkenal  
+1317. 重要（じゅうよう） penting  
+1318. 些細（ささい） sepele  
+1319. 貴重（きちょう） berharga  
+1320. 無価値（むかち） tidak berharga  
+
+1321. 高級（こうきゅう） mewah  
+1322. 低級（ていきゅう） kelas rendah  
+1323. 上品（じょうひん） elegan  
+1324. 下品（げひん） kasar / tidak sopan  
+1325. 快適（かいてき） nyaman  
+1326. 不快（ふかい） tidak nyaman  
+1327. 清潔（せいけつ） bersih  
+1328. 不潔（ふけつ） kotor  
+1329. 新鮮（しんせん） segar  
+1330. 古臭い（ふるくさい） kuno / usang  
+
+1331. 積極的（せっきょくてき） aktif / proaktif  
+1332. 消極的（しょうきょくてき） pasif  
+1333. 真面目（まじめ） serius  
+1334. 不真面目（ふまじめ） tidak serius  
+1335. 素直（すなお） jujur / patuh  
+1336. 頑固（がんこ） keras kepala  
+1337. 冷静（れいせい） tenang  
+1338. 感情的（かんじょうてき） emosional  
+1339. 謙虚（けんきょ） rendah hati  
+1340. 傲慢（ごうまん） sombong  
+
+1341. 穏やか（おだやか） damai / lembut  
+1342. 激しい（はげしい） keras / intens  
+1343. 丁寧（ていねい） sopan  
+1344. 乱暴（らんぼう） kasar  
+1345. 正直（しょうじき） jujur  
+1346. 嘘つき（うそつき） pembohong  
+1347. 勤勉（きんべん） rajin  
+1348. 怠け者（なまけもの） pemalas  
+1349. 賢い（かしこい） pintar  
+1350. 愚か（おろか） bodoh  
+
+1351. 幸運（こううん） keberuntungan  
+1352. 不運（ふうん） kesialan  
+1353. 安心（あんしん） lega  
+1354. 心配（しんぱい） khawatir  
+1355. 喜び（よろこび） kegembiraan  
+1356. 悲しみ（かなしみ） kesedihan  
+1357. 興奮（こうふん） bersemangat  
+1358. 落ち着く（おちつく） tenang  
+1359. 緊張（きんちょう） tegang  
+1360. 恐怖（きょうふ） ketakutan  
+
+1361. 満足（まんぞく） puas  
+1362. 不満（ふまん） tidak puas  
+1363. 感謝（かんしゃ） rasa terima kasih  
+1364. 尊敬（そんけい） rasa hormat  
+1365. 嫉妬（しっと） cemburu  
+1366. 憧れ（あこがれ） kekaguman  
+1367. 興味（きょうみ） minat  
+1368. 関心（かんしん） ketertarikan  
+1369. 無関心（むかんしん） tidak peduli  
+1370. 熱心（ねっしん） antusias  
+
+1371. 真剣（しんけん） sungguh‑sungguh  
+1372. 冗談（じょうだん） bercanda  
+1373. 本気（ほんき） serius  
+1374. 適当（てきとう） asal-asalan / sesuai  
+1375. 迷惑（めいわく） merepotkan  
+1376. 面倒（めんどう） merepotkan / ribet  
+1377. 便利（べんり） praktis  
+1378. 不便（ふべん） tidak praktis  
+1379. 有利（ゆうり） menguntungkan  
+1380. 不利（ふり） merugikan  
+
+1381. 自由（じゆう） bebas  
+1382. 不自由（ふじゆう） tidak bebas  
+1383. 平等（びょうどう） setara  
+1384. 不平等（ふびょうどう） tidak setara  
+1385. 公平（こうへい） adil  
+1386. 不公平（ふこうへい） tidak adil  
+1387. 正義（せいぎ） keadilan  
+1388. 不正（ふせい） kecurangan  
+1389. 合法（ごうほう） legal  
+1390. 違法（いほう） ilegal  
+
+1391. 可能（かのう） mungkin  
+1392. 不可能（ふかのう） tidak mungkin  
+1393. 必要（ひつよう） perlu  
+1394. 不必要（ふひつよう） tidak perlu  
+1395. 適切（てきせつ） tepat  
+1396. 不適切（ふてきせつ） tidak tepat  
+1397. 重要視（じゅうようし） memprioritaskan  
+1398. 軽視（けいし） meremehkan  
+1399. 強調（きょうちょう） penekanan  
+1400. 無視（むし） mengabaikan  
+
+1401. 判断力（はんだんりょく） kemampuan menilai  
+1402. 決断力（けつだんりょく） kemampuan mengambil keputusan  
+1403. 集中力（しゅうちゅうりょく） kemampuan fokus  
+1404. 想像力（そうぞうりょく） daya imajinasi  
+1405. 記憶力（きおくりょく） daya ingat  
+1406. 行動力（こうどうりょく） kemampuan bertindak  
+1407. 協調性（きょうちょうせい） kemampuan bekerja sama  
+1408. 主体性（しゅたいせい） kemandirian  
+1409. 責任感（せきにんかん） rasa tanggung jawab  
+1410. 達成感（たっせいかん） rasa pencapaian  
+
+1411. 満足感（まんぞくかん） rasa puas  
+1412. 不安感（ふあんかん） rasa cemas  
+1413. 安心感（あんしんかん） rasa aman  
+1414. 緊張感（きんちょうかん） rasa tegang  
+1415. 孤独（こどく） kesepian  
+1416. 友情（ゆうじょう） persahabatan  
+1417. 愛情（あいじょう） kasih sayang  
+1418. 憎悪（ぞうお） kebencian  
+1419. 嫉妬心（しっとしん） rasa cemburu  
+1420. 恐怖心（きょうふしん） rasa takut  
+
+1421. 意識（いしき） kesadaran  
+1422. 無意識（むいしき） bawah sadar  
+1423. 本能（ほんのう） insting  
+1424. 直感（ちょっかん） intuisi  
+1425. 思考（しこう） pemikiran  
+1426. 判断（はんだん） penilaian  
+1427. 理解（りかい） pemahaman  
+1428. 認識（にんしき） pengenalan  
+1429. 解釈（かいしゃく） interpretasi  
+1430. 記憶（きおく） memori  
+
+1431. 価値観（かちかん） nilai hidup  
+1432. 世界観（せかいかん） pandangan dunia  
+1433. 人生観（じんせいかん） pandangan hidup  
+1434. 美学（びがく） estetika  
+1435. 哲学（てつがく） filsafat  
+1436. 思想（しそう） ideologi  
+1437. 宗教（しゅうきょう） agama  
+1438. 信仰（しんこう） kepercayaan  
+1439. 伝統（でんとう） tradisi  
+1440. 文化（ぶんか） budaya  
+
+1441. 習慣（しゅうかん） kebiasaan  
+1442. 礼儀（れいぎ） etika / sopan santun  
+1443. 作法（さほう） tata cara  
+1444. 慣習（かんしゅう） adat  
+1445. 風習（ふうしゅう） kebiasaan budaya  
+1446. 祭り（まつり） festival  
+1447. 行事（ぎょうじ） acara  
+1448. 儀式（ぎしき） upacara  
+1449. 祝い（いわい） perayaan  
+1450. 祈り（いのり） doa  
+
+1451. 歴史（れきし） sejarah  
+1452. 時代（じだい） zaman  
+1453. 古代（こだい） zaman kuno  
+1454. 中世（ちゅうせい） abad pertengahan  
+1455. 近代（きんだい） zaman modern awal  
+1456. 現代（げんだい） zaman modern  
+1457. 文明（ぶんめい） peradaban  
+1458. 国家（こっか） negara  
+1459. 政府（せいふ） pemerintahan  
+1460. 政治（せいじ） politik  
+
+1461. 法律（ほうりつ） hukum  
+1462. 規則（きそく） aturan  
+1463. 条例（じょうれい） peraturan daerah  
+1464. 憲法（けんぽう） konstitusi  
+1465. 権利（けんり） hak  
+1466. 義務（ぎむ） kewajiban  
+1467. 罰（ばつ） hukuman  
+1468. 罰金（ばっきん） denda  
+1469. 訴訟（そしょう） gugatan  
+1470. 裁判（さいばん） pengadilan  
+
+1471. 判決（はんけつ） putusan  
+1472. 証言（しょうげん） kesaksian  
+1473. 証拠（しょうこ） bukti  
+1474. 弁護士（べんごし） pengacara  
+1475. 検察（けんさつ） jaksa  
+1476. 被告（ひこく） terdakwa  
+1477. 原告（げんこく） penggugat  
+1478. 容疑者（ようぎしゃ） tersangka  
+1479. 犯罪（はんざい） kejahatan  
+1480. 事件（じけん） kasus  
+
+1481. 事故（じこ） kecelakaan  
+1482. 災害（さいがい） bencana  
+1483. 地震（じしん） gempa bumi  
+1484. 津波（つなみ） tsunami  
+1485. 台風（たいふう） topan  
+1486. 洪水（こうずい） banjir  
+1487. 火災（かさい） kebakaran  
+1488. 噴火（ふんか） letusan gunung  
+1489. 避難（ひなん） evakuasi  
+1490. 救助（きゅうじょ） penyelamatan  
+
+1491. 支援（しえん） bantuan  
+1492. 救援（きゅうえん） pertolongan  
+1493. 防災（ぼうさい） mitigasi bencana  
+1494. 対策（たいさく） langkah penanganan  
+1495. 危険区域（きけんくいき） zona berbahaya  
+1496. 安全区域（あんぜんくいき） zona aman  
+1497. 警報（けいほう） peringatan  
+1498. 注意報（ちゅういほう） peringatan ringan  
+1499. 予測（よそく） prediksi  
+1500. 観測（かんそく） pengamatan  
+
+1501. 測定（そくてい） pengukuran  
+1502. 計測（けいそく） pengukuran teknis  
+1503. 分析（ぶんせき） analisis  
+1504. 評価（ひょうか） evaluasi  
+1505. 解析（かいせき） analisis mendalam  
+1506. 調査（ちょうさ） penyelidikan  
+1507. 検査（けんさ） pemeriksaan  
+1508. 点検（てんけん） inspeksi  
+1509. 試験（しけん） pengujian  
+1510. 実験（じっけん） eksperimen  
+
+1511. 設計（せっけい） desain  
+1512. 開発（かいはつ） pengembangan  
+1513. 製造（せいぞう） produksi  
+1514. 生産（せいさん） manufaktur  
+1515. 加工（かこう） pemrosesan  
+1516. 組立（くみたて） perakitan  
+1517. 修理（しゅうり） perbaikan  
+1518. 故障（こしょう） kerusakan  
+1519. 稼働（かどう） beroperasi  
+1520. 停止（ていし） berhenti  
+
+1521. 電力（でんりょく） tenaga listrik  
+1522. 電圧（でんあつ） tegangan  
+1523. 電流（でんりゅう） arus listrik  
+1524. 回路（かいろ） rangkaian  
+1525. 配線（はいせん） kabel / wiring  
+1526. 接続（せつぞく） koneksi  
+1527. 通信（つうしん） komunikasi  
+1528. 信号（しんごう） sinyal  
+1529. 伝送（でんそう） transmisi  
+1530. 制御（せいぎょ） kontrol  
+
+1531. 自動（じどう） otomatis  
+1532. 手動（しゅどう） manual  
+1533. 反応（はんのう） respons  
+1534. 動作（どうさ） operasi / gerakan  
+1535. 作動（さどう） berfungsi  
+1536. 起動（きどう） menyalakan  
+1537. 再起動（さいきどう） restart  
+1538. 停電（ていでん） mati listrik  
+1539. 復旧（ふっきゅう） pemulihan  
+1540. 障害（しょうがい） gangguan  
+
+1541. エラー error  
+1542. 不具合（ふぐあい） bug / masalah  
+1543. 修正（しゅうせい） perbaikan  
+1544. 更新（こうしん） pembaruan  
+1545. バージョン versi  
+1546. 設定（せってい） pengaturan  
+1547. 初期化（しょきか） reset  
+1548. 保存（ほぞん） menyimpan  
+1549. 読み込み（よみこみ） loading  
+1550. 書き込み（かきこみ） write data  
+
+1551. アプリ aplikasi  
+1552. ソフトウェア software  
+1553. ハードウェア hardware  
+1554. デバイス perangkat  
+1555. システム sistem  
+1556. ネットワーク jaringan  
+1557. サーバー server  
+1558. クラウド cloud  
+1559. データベース database  
+1560. セキュリティ keamanan  
+
+1561. 暗号化（あんごうか） enkripsi  
+1562. 認証（にんしょう） autentikasi  
+1563. 権限（けんげん） hak akses  
+1564. 管理者（かんりしゃ） admin  
+1565. 利用者（りようしゃ） pengguna  
+1566. 許可（きょか） izin  
+1567. 禁止（きんし） larangan  
+1568. 制限（せいげん） batasan  
+1569. 監視（かんし） monitoring  
+1570. 保護（ほご） perlindungan  
+
+1571. 侵入（しんにゅう） penyusupan  
+1572. 攻撃（こうげき） serangan  
+1573. 防御（ぼうぎょ） pertahanan  
+1574. 対策（たいさく） langkah pencegahan  
+1575. 警告（けいこく） peringatan  
+1576. 危険（きけん） bahaya  
+1577. 安全（あんぜん） aman  
+1578. 異常（いじょう） abnormal  
+1579. 正常（せいじょう） normal  
+1580. 復元（ふくげん） restore  
+
+1581. バックアップ backup  
+1582. 復旧（ふっきゅう） recovery  
+1583. 障害（しょうがい） error / gangguan  
+1584. 再構築（さいこうちく） rebuild  
+1585. 移行（いこう） migrasi  
+1586. 同期（どうき） sinkronisasi  
+1587. 共有（きょうゆう） berbagi  
+1588. 転送（てんそう） transfer  
+1589. 送信（そうしん） mengirim  
+1590. 受信（じゅしん） menerima  
+
+1591. 接続（せつぞく） koneksi  
+1592. 切断（せつだん） disconnect  
+1593. 通信（つうしん） komunikasi  
+1594. 回線（かいせん） jalur komunikasi  
+1595. 帯域（たいいき） bandwidth  
+1596. 遅延（ちえん） delay  
+1597. 速度（そくど） kecepatan  
+1598. 安定性（あんていせい） stabilitas  
+1599. 信頼性（しんらいせい） reliability  
+1600. 効率（こうりつ） efisiensi  
+
+1601. 効率的（こうりつてき） efisien  
+1602. 非効率（ひこうりつ） tidak efisien  
+1603. 生産的（せいさんてき） produktif  
+1604. 非生産的（ひせいさんてき） tidak produktif  
+1605. 実用的（じつようてき） praktis  
+1606. 理論的（りろんてき） teoretis  
+1607. 感覚的（かんかくてき） intuitif  
+1608. 客観的（きゃっかんてき） objektif  
+1609. 主観的（しゅかんてき） subjektif  
+1610. 論理的（ろんりてき） logis  
+
+1611. 非論理的（ひろんりてき） tidak logis  
+1612. 科学的（かがくてき） ilmiah  
+1613. 非科学的（ひかがくてき） tidak ilmiah  
+1614. 技術的（ぎじゅつてき） teknis  
+1615. 経済的（けいざいてき） ekonomis  
+1616. 社会的（しゃかいてき） sosial  
+1617. 文化的（ぶんかてき） budaya  
+1618. 歴史的（れきしてき） historis  
+1619. 政治的（せいじてき） politis  
+1620. 法的（ほうてき） legal  
+
+1621. 道徳的（どうとくてき） moral  
+1622. 倫理的（りんりてき） etis  
+1623. 宗教的（しゅうきょうてき） religius  
+1624. 美的（びてき） estetis  
+1625. 芸術的（げいじゅつてき） artistik  
+1626. 感情的（かんじょうてき） emosional  
+1627. 冷静（れいせい） tenang  
+1628. 穏当（おんとう） wajar  
+1629. 過激（かげき） ekstrem  
+1630. 適度（てきど） moderat  
+
+1631. 過度（かど） berlebihan  
+1632. 最適（さいてき） optimal  
+1633. 不適（ふてき） tidak cocok  
+1634. 有効（ゆうこう） efektif  
+1635. 無効（むこう） tidak berlaku  
+1636. 有害（ゆうがい） berbahaya  
+1637. 無害（むがい） tidak berbahaya  
+1638. 安全性（あんぜんせい） tingkat keamanan  
+1639. 危険性（きけんせい） tingkat risiko  
+1640. 信頼性（しんらいせい） keandalan  
+
+1641. 耐久性（たいきゅうせい） daya tahan  
+1642. 柔軟性（じゅうなんせい） fleksibilitas  
+1643. 弾力性（だんりょくせい） elastisitas  
+1644. 拡張性（かくちょうせい） skalabilitas  
+1645. 互換性（ごかんせい） kompatibilitas  
+1646. 可用性（かようせい） ketersediaan  
+1647. 効能（こうのう） khasiat  
+1648. 性能（せいのう） performa  
+1649. 機能（きのう） fungsi  
+1650. 特性（とくせい） karakteristik  
+
+1651. 要素（ようそ） elemen  
+1652. 構造（こうぞう） struktur  
+1653. 仕組み（しくみ） mekanisme  
+1654. 原理（げんり） prinsip  
+1655. 理屈（りくつ） logika dasar  
+1656. 根拠（こんきょ） dasar / landasan  
+1657. 前提（ぜんてい） premis  
+1658. 仮定（かてい） asumsi  
+1659. 条件（じょうけん） syarat  
+1660. 制約（せいやく） batasan  
+
+1661. 例外（れいがい） pengecualian  
+1662. 標準（ひょうじゅん） standar  
+1663. 基準（きじゅん） patokan  
+1664. 規格（きかく） spesifikasi  
+1665. 仕様（しよう） spesifikasi teknis  
+1666. 設定（せってい） pengaturan  
+1667. 調整（ちょうせい） penyesuaian  
+1668. 最適化（さいてきか） optimisasi  
+1669. 改良（かいりょう） peningkatan  
+1670. 改造（かいぞう） modifikasi  
+
+1671. 変更（へんこう） perubahan  
+1672. 修正（しゅうせい） koreksi  
+1673. 更新（こうしん） pembaruan  
+1674. 追加（ついか） penambahan  
+1675. 削除（さくじょ） penghapusan  
+1676. 移動（いどう） pemindahan  
+1677. 複製（ふくせい） duplikasi  
+1678. 変換（へんかん） konversi  
+1679. 分割（ぶんかつ） pemisahan  
+1680. 統合（とうごう） penggabungan  
+
+1681. 保存（ほぞん） penyimpanan  
+1682. 読み取り（よみとり） pembacaan  
+1683. 書き込み（かきこみ） penulisan data  
+1684. 送信（そうしん） pengiriman  
+1685. 受信（じゅしん） penerimaan  
+1686. 転送（てんそう） transfer  
+1687. 同期（どうき） sinkronisasi  
+1688. 共有（きょうゆう） berbagi  
+1689. 配布（はいふ） distribusi  
+1690. 配信（はいしん） streaming / distribusi digital  
+
+1691. 接続（せつぞく） koneksi  
+1692. 切断（せつだん） pemutusan  
+1693. 通信（つうしん） komunikasi  
+1694. 回線（かいせん） jalur komunikasi  
+1695. 帯域（たいいき） bandwidth  
+1696. 遅延（ちえん） delay  
+1697. 混雑（こんざつ） kemacetan jaringan  
+1698. 障害（しょうがい） gangguan  
+1699. 復旧（ふっきゅう） pemulihan  
+1700. 復元（ふくげん） restore  
+
+1701. 解析（かいせき） analisis mendalam  
+1702. 分析結果（ぶんせきけっか） hasil analisis  
+1703. 統計（とうけい） statistik  
+1704. 数値（すうち） nilai numerik  
+1705. 変数（へんすう） variabel  
+1706. 定数（ていすう） konstanta  
+1707. 関数（かんすう） fungsi  
+1708. 係数（けいすう） koefisien  
+1709. 計算式（けいさんしき） rumus  
+1710. 証明（しょうめい） pembuktian  
+
+1711. 仮説（かせつ） hipotesis  
+1712. 検証（けんしょう） verifikasi  
+1713. 実証（じっしょう） pembuktian nyata  
+1714. 理論（りろん） teori  
+1715. 原理（げんり） prinsip  
+1716. 法則（ほうそく） hukum (sains)  
+1717. 現象（げんしょう） fenomena  
+1718. 事象（じしょう） kejadian  
+1719. 反応（はんのう） reaksi  
+1720. 作用（さよう） efek / aksi  
+
+1721. 影響（えいきょう） pengaruh  
+1722. 効果（こうか） efek  
+1723. 効能（こうのう） khasiat  
+1724. 性質（せいしつ） sifat  
+1725. 特性（とくせい） karakteristik  
+1726. 構造（こうぞう） struktur  
+1727. 組成（そせい） komposisi  
+1728. 成分（せいぶん） kandungan  
+1729. 材質（ざいしつ） kualitas bahan  
+1730. 密度（みつど） densitas  
+
+1731. 温度（おんど） suhu  
+1732. 湿度（しつど） kelembapan  
+1733. 圧力（あつりょく） tekanan  
+1734. 体積（たいせき） volume  
+1735. 重量（じゅうりょう） berat  
+1736. 質量（しつりょう） massa  
+1737. 速度（そくど） kecepatan  
+1738. 加速度（かそくど） percepatan  
+1739. 距離（きょり） jarak  
+1740. 時間（じかん） waktu  
+
+1741. 周波数（しゅうはすう） frekuensi  
+1742. 波長（はちょう） panjang gelombang  
+1743. 電磁波（でんじは） gelombang elektromagnetik  
+1744. 光速（こうそく） kecepatan cahaya  
+1745. 音速（おんそく） kecepatan suara  
+1746. 振動（しんどう） getaran  
+1747. 摩擦（まさつ） gesekan  
+1748. 衝撃（しょうげき） benturan  
+1749. 反射（はんしゃ） pantulan  
+1750. 屈折（くっせつ） pembiasan  
+
+1751. 吸収（きゅうしゅう） penyerapan  
+1752. 放出（ほうしゅつ） pelepasan  
+1753. 蒸発（じょうはつ） penguapan  
+1754. 凝固（ぎょうこ） pembekuan  
+1755. 融解（ゆうかい） pelelehan  
+1756. 変形（へんけい） deformasi  
+1757. 破壊（はかい） kerusakan / kehancuran  
+1758. 分解（ぶんかい） pemecahan  
+1759. 合成（ごうせい） sintesis  
+1760. 反応速度（はんのうそくど） laju reaksi  
+
+1761. 化学式（かがくしき） rumus kimia  
+1762. 分子（ぶんし） molekul  
+1763. 原子（げんし） atom  
+1764. 電子（でんし） elektron  
+1765. 陽子（ようし） proton  
+1766. 中性子（ちゅうせいし） neutron  
+1767. 電荷（でんか） muatan listrik  
+1768. イオン ion  
+1769. 酸（さん） asam  
+1770. 塩基（えんき） basa  
+
+1771. 中和（ちゅうわ） netralisasi  
+1772. 酸化（さんか） oksidasi  
+1773. 還元（かんげん） reduksi  
+1774. 触媒（しょくばい） katalis  
+1775. 溶液（ようえき） larutan  
+1776. 溶媒（ようばい） pelarut  
+1777. 溶質（ようしつ） zat terlarut  
+1778. 濃度（のうど） konsentrasi  
+1779. 沈殿（ちんでん） endapan  
+1780. 蒸留（じょうりゅう） distilasi  
+
+1781. 分留（ぶんりゅう） fraksinasi  
+1782. 抽出（ちゅうしゅつ） ekstraksi  
+1783. 吸着（きゅうちゃく） adsorpsi  
+1784. 吸収（きゅうしゅう） absorpsi  
+1785. 分析装置（ぶんせきそうち） alat analisis  
+1786. 測定器（そくていき） alat ukur  
+1787. 顕微鏡（けんびきょう） mikroskop  
+1788. 望遠鏡（ぼうえんきょう） teleskop  
+1789. センサー sensor  
+1790. モーター motor  
+
+1791. 発電（はつでん） pembangkitan listrik  
+1792. 送電（そうでん） transmisi listrik  
+1793. 配電（はいでん） distribusi listrik  
+1794. 電源（でんげん） sumber listrik  
+1795. 充電（じゅうでん） pengisian daya  
+1796. 放電（ほうでん） pelepasan daya  
+1797. 電池（でんち） baterai  
+1798. 蓄電（ちくでん） penyimpanan listrik  
+1799. 太陽光（たいようこう） tenaga surya  
+1800. 風力（ふうりょく） tenaga angin  
+
+1801. 水力（すいりょく） tenaga air  
+1802. 地熱（ちねつ） panas bumi  
+1803. 原子力（げんしりょく） tenaga nuklir  
+1804. 再生可能エネルギー（さいせいかのうエネルギー） energi terbarukan  
+1805. 資源（しげん） sumber daya  
+1806. 枯渇（こかつ） kehabisan / depletion  
+1807. 環境（かんきょう） lingkungan  
+1808. 生態系（せいたいけい） ekosistem  
+1809. 汚染（おせん） polusi  
+1810. 大気汚染（たいきおせん） polusi udara  
+
+1811. 水質汚染（すいしつおせん） polusi air  
+1812. 土壌汚染（どじょうおせん） polusi tanah  
+1813. 温暖化（おんだんか） pemanasan global  
+1814. 気候変動（きこうへんどう） perubahan iklim  
+1815. 温室効果（おんしつこうか） efek rumah kaca  
+1816. 排出（はいしゅつ） emisi  
+1817. 削減（さくげん） pengurangan  
+1818. 再利用（さいりよう） reuse  
+1819. 再生（さいせい） recycle  
+1820. 分別（ぶんべつ） pemilahan sampah  
+
+1821. 廃棄物（はいきぶつ） limbah  
+1822. 有害物質（ゆうがいぶっしつ） zat berbahaya  
+1823. 無害化（むがいか） netralisasi  
+1824. 処理（しょり） pengolahan  
+1825. 処分（しょぶん） pembuangan  
+1826. 浄化（じょうか） pemurnian  
+1827. 保全（ほぜん） konservasi  
+1828. 保護（ほご） perlindungan  
+1829. 伐採（ばっさい） penebangan  
+1830. 植林（しょくりん） penanaman hutan  
+
+1831. 野生動物（やせいどうぶつ） satwa liar  
+1832. 絶滅（ぜつめつ） kepunahan  
+1833. 保護区域（ほごくいき） kawasan konservasi  
+1834. 自然公園（しぜんこうえん） taman alam  
+1835. 生物多様性（せいぶつたようせい） biodiversitas  
+1836. 生息地（せいそくち） habitat  
+1837. 捕獲（ほかく） penangkapan  
+1838. 放流（ほうりゅう） pelepasan kembali  
+1839. 飼育（しいく） pemeliharaan  
+1840. 養殖（ようしょく） budidaya  
+
+1841. 農業（のうぎょう） pertanian  
+1842. 畜産（ちくさん） peternakan  
+1843. 林業（りんぎょう） kehutanan  
+1844. 漁業（ぎょぎょう） perikanan  
+1845. 作物（さくもつ） tanaman  
+1846. 収穫（しゅうかく） panen  
+1847. 肥料（ひりょう） pupuk  
+1848. 農薬（のうやく） pestisida  
+1849. 栽培（さいばい） budidaya  
+1850. 耕す（たがやす） mengolah tanah  
+
+1851. 種（たね） benih  
+1852. 発芽（はつが） perkecambahan  
+1853. 成長（せいちょう） pertumbuhan  
+1854. 開花（かいか） berbunga  
+1855. 結実（けつじつ） berbuah  
+1856. 品種（ひんしゅ） varietas  
+1857. 改良（かいりょう） perbaikan varietas  
+1858. 遺伝子（いでんし） gen  
+1859. 遺伝（いでん） pewarisan  
+1860. 遺伝子組換え（いでんしくみかえ） rekayasa genetika  
+
+1861. 土壌（どじょう） tanah  
+1862. 地層（ちそう） lapisan tanah  
+1863. 地盤（じばん） fondasi tanah  
+1864. 地形（ちけい） bentuk permukaan bumi  
+1865. 地質（ちしつ） geologi  
+1866. 岩石（がんせき） batuan  
+1867. 鉱物（こうぶつ） mineral  
+1868. 化石（かせき） fosil  
+1869. 地震帯（じしんたい） zona gempa  
+1870. 活火山（かっかざん） gunung berapi aktif  
+
+1871. 断層（だんそう） patahan  
+1872. プレート tektonik lempeng  
+1873. 地殻（ちかく） kerak bumi  
+1874. マグマ magma  
+1875. 溶岩（ようがん） lava  
+1876. 噴火（ふんか） erupsi  
+1877. 地震（じしん） gempa bumi  
+1878. 震源（しんげん） pusat gempa  
+1879. 震度（しんど） skala intensitas gempa  
+1880. 津波（つなみ） tsunami  
+
+1881. 洪水（こうずい） banjir  
+1882. 干ばつ（かんばつ） kekeringan  
+1883. 土砂崩れ（どしゃくずれ） longsor  
+1884. 台風（たいふう） topan  
+1885. 竜巻（たつまき） tornado  
+1886. 落雷（らくらい） sambaran petir  
+1887. 気象（きしょう） meteorologi  
+1888. 天候（てんこう） kondisi cuaca  
+1889. 予報（よほう） prakiraan  
+1890. 観測（かんそく） observasi  
+
+1891. 気圧（きあつ） tekanan udara  
+1892. 風速（ふうそく） kecepatan angin  
+1893. 降水量（こうすいりょう） curah hujan  
+1894. 日照（にっしょう） penyinaran matahari  
+1895. 湿度（しつど） kelembapan  
+1896. 気温（きおん） suhu udara  
+1897. 最高気温（さいこうきおん） suhu tertinggi  
+1898. 最低気温（さいていきおん） suhu terendah  
+1899. 平均気温（へいきんきおん） suhu rata‑rata  
+1900. 異常気象（いじょうきしょう） cuaca ekstrem  
+
+1901. 季節（きせつ） musim  
+1902. 春（はる） musim semi  
+1903. 夏（なつ） musim panas  
+1904. 秋（あき） musim gugur  
+1905. 冬（ふゆ） musim dingin  
+1906. 気候（きこう） iklim  
+1907. 天気（てんき） cuaca  
+1908. 晴れ（はれ） cerah  
+1909. 曇り（くもり） berawan  
+1910. 雨（あめ） hujan  
+
+1911. 雪（ゆき） salju  
+1912. 霧（きり） kabut  
+1913. 雷（かみなり） petir  
+1914. 風（かぜ） angin  
+1915. 台風（たいふう） topan  
+1916. 気温（きおん） suhu  
+1917. 湿気（しっけ） kelembapan  
+1918. 乾燥（かんそう） kering  
+1919. 日差し（ひざし） sinar matahari  
+1920. 紫外線（しがいせん） sinar UV  
+
+1921. 景色（けしき） pemandangan  
+1922. 風景（ふうけい） lanskap  
+1923. 自然（しぜん） alam  
+1924. 山脈（さんみゃく） pegunungan  
+1925. 平野（へいや） dataran  
+1926. 丘（おか） bukit  
+1927. 谷（たに） lembah  
+1928. 滝（たき） air terjun  
+1929. 湖（みずうみ） danau  
+1930. 池（いけ） kolam  
+
+1931. 川（かわ） sungai  
+1932. 海（うみ） laut  
+1933. 海岸（かいがん） pantai  
+1934. 砂浜（すなはま） pasir pantai  
+1935. 岩（いわ） batu besar  
+1936. 洞窟（どうくつ） gua  
+1937. 森（もり） hutan  
+1938. 林（はやし） rimbunan pohon  
+1939. 草原（そうげん） padang rumput  
+1940. 砂漠（さばく） gurun  
+
+1941. 動物（どうぶつ） hewan  
+1942. 植物（しょくぶつ） tumbuhan  
+1943. 鳥（とり） burung  
+1944. 魚（さかな） ikan  
+1945. 昆虫（こんちゅう） serangga  
+1946. 哺乳類（ほにゅうるい） mamalia  
+1947. 爬虫類（はちゅうるい） reptil  
+1948. 両生類（りょうせいるい） amfibi  
+1949. 微生物（びせいぶつ） mikroorganisme  
+1950. 種類（しゅるい） jenis  
+
+1951. 生活（せいかつ） kehidupan  
+1952. 暮らし（くらし） kehidupan sehari‑hari  
+1953. 家事（かじ） pekerjaan rumah  
+1954. 掃除（そうじ） bersih‑bersih  
+1955. 洗濯（せんたく） mencuci  
+1956. 料理（りょうり） memasak  
+1957. 買い物（かいもの） belanja  
+1958. 通勤（つうきん） pergi kerja  
+1959. 通学（つうがく） pergi sekolah  
+1960. 外出（がいしゅつ） keluar rumah  
+
+1961. 帰宅（きたく） pulang ke rumah  
+1962. 休憩（きゅうけい） istirahat  
+1963. 睡眠（すいみん） tidur  
+1964. 起床（きしょう） bangun tidur  
+1965. 就寝（しゅうしん） tidur malam  
+1966. 入浴（にゅうよく） mandi  
+1967. 散歩（さんぽ） jalan‑jalan  
+1968. 運動（うんどう） olahraga  
+1969. 趣味（しゅみ） hobi  
+1970. 娯楽（ごらく） hiburan  
+
+1971. 音楽（おんがく） musik  
+1972. 映画（えいが） film  
+1973. 読書（どくしょ） membaca  
+1974. ゲーム permainan  
+1975. 旅行（りょこう） traveling  
+1976. 写真（しゃしん） fotografi  
+1977. 美術（びじゅつ） seni rupa  
+1978. 手芸（しゅげい） kerajinan tangan  
+1979. 料理（りょうり） memasak (hobi)  
+1980. ガーデニング berkebun  
+
+1981. 健康（けんこう） kesehatan  
+1982. 病気（びょうき） penyakit  
+1983. けが cedera  
+1984. 症状（しょうじょう） gejala  
+1985. 診断（しんだん） diagnosis  
+1986. 治療（ちりょう） perawatan  
+1987. 回復（かいふく） pemulihan  
+1988. 予防（よぼう） pencegahan  
+1989. 栄養（えいよう） nutrisi  
+1990. 運動不足（うんどうぶそく） kurang olahraga  
+
+1991. 医者（いしゃ） dokter  
+1992. 看護師（かんごし） perawat  
+1993. 患者（かんじゃ） pasien  
+1994. 病院（びょういん） rumah sakit  
+1995. 薬局（やっきょく） apotek  
+1996. 薬（くすり） obat  
+1997. 注射（ちゅうしゃ） suntikan  
+1998. 手術（しゅじゅつ） operasi  
+1999. 救急（きゅうきゅう） gawat darurat  
+2000. 応急処置（おうきゅうしょち） pertolongan pertama  
+
+2001. 医療（いりょう） medis  
+2002. 医学（いがく） ilmu kedokteran  
+2003. 解剖学（かいぼうがく） anatomi  
+2004. 生理学（せいりがく） fisiologi  
+2005. 病理学（びょうりがく） patologi  
+2006. 免疫（めんえき） imun  
+2007. 感染（かんせん） infeksi  
+2008. 伝染（でんせん） penularan  
+2009. 細菌（さいきん） bakteri  
+2010. ウイルス virus  
+
+2011. 真菌（しんきん） jamur  
+2012. 寄生虫（きせいちゅう） parasit  
+2013. 炎症（えんしょう） inflamasi  
+2014. 腫瘍（しゅよう） tumor  
+2015. 良性（りょうせい） jinak  
+2016. 悪性（あくせい） ganas  
+2017. 症候（しょうこう） tanda klinis  
+2018. 診察（しんさつ） pemeriksaan  
+2019. 検査（けんさ） tes medis  
+2020. 血液検査（けつえきけんさ） tes darah  
+
+2021. X線（エックスせん） rontgen  
+2022. CTスキャン CT scan  
+2023. MRI MRI  
+2024. 超音波（ちょうおんぱ） USG  
+2025. 心電図（しんでんず） EKG  
+2026. 血圧（けつあつ） tekanan darah  
+2027. 脈拍（みゃくはく） denyut nadi  
+2028. 体温（たいおん） suhu tubuh  
+2029. 呼吸（こきゅう） pernapasan  
+2030. 酸素（さんそ） oksigen  
+
+2031. 点滴（てんてき） infus  
+2032. 薬剤（やくざい） obat‑obatan  
+2033. 抗生物質（こうせいぶっしつ） antibiotik  
+2034. 鎮痛剤（ちんつうざい） obat pereda nyeri  
+2035. 解熱剤（げねつざい） obat penurun demam  
+2036. 抗炎症薬（こうえんしょうやく） anti‑inflamasi  
+2037. ワクチン vaksin  
+2038. 麻酔（ますい） anestesi  
+2039. 局所麻酔（きょくしょますい） anestesi lokal  
+2040. 全身麻酔（ぜんしんますい） anestesi total  
+
+2041. 手術室（しゅじゅつしつ） ruang operasi  
+2042. 手術台（しゅじゅつだい） meja operasi  
+2043. 器具（きぐ） alat medis  
+2044. メス pisau bedah  
+2045. 注射器（ちゅうしゃき） syringe  
+2046. 包帯（ほうたい） perban  
+2047. ガーゼ kasa  
+2048. 消毒（しょうどく） disinfeksi  
+2049. 滅菌（めっきん） sterilisasi  
+2050. 処方（しょほう） resep dokter  
+
+2051. 服用（ふくよう） konsumsi obat  
+2052. 副作用（ふくさよう） efek samping  
+2053. アレルギー alergi  
+2054. 免疫力（めんえきりょく） daya tahan tubuh  
+2055. 栄養素（えいようそ） nutrisi  
+2056. 代謝（たいしゃ） metabolisme  
+2057. 消化（しょうか） pencernaan  
+2058. 吸収（きゅうしゅう） penyerapan  
+2059. 排泄（はいせつ） ekskresi  
+2060. 循環（じゅんかん） sirkulasi  
+
+2061. 呼吸器（こきゅうき） sistem pernapasan  
+2062. 消化器（しょうかき） sistem pencernaan  
+2063. 循環器（じゅんかんき） sistem kardiovaskular  
+2064. 神経系（しんけいけい） sistem saraf  
+2065. 内分泌（ないぶんぴつ） endokrin  
+2066. 骨格（こっかく） rangka  
+2067. 筋肉（きんにく） otot  
+2068. 関節（かんせつ） sendi  
+2069. 臓器（ぞうき） organ  
+2070. 肺（はい） paru‑paru  
+
+2071. 心臓（しんぞう） jantung  
+2072. 肝臓（かんぞう） hati  
+2073. 腎臓（じんぞう） ginjal  
+2074. 胃（い） lambung  
+2075. 腸（ちょう） usus  
+2076. 脳（のう） otak  
+2077. 皮膚（ひふ） kulit  
+2078. 血管（けっかん） pembuluh darah  
+2079. 神経（しんけい） saraf  
+2080. 骨（ほね） tulang  
+
+2081. 病棟（びょうとう） bangsal rumah sakit  
+2082. 入院（にゅういん） rawat inap  
+2083. 退院（たいいん） keluar dari rumah sakit  
+2084. 通院（つういん） kontrol rutin  
+2085. 救急車（きゅうきゅうしゃ） ambulans  
+2086. 救命（きゅうめい） penyelamatan nyawa  
+2087. 緊急（きんきゅう） darurat  
+2088. 重症（じゅうしょう） kondisi parah  
+2089. 軽症（けいしょう） kondisi ringan  
+2090. 回復期（かいふくき） masa pemulihan  
+
+2091. 健康診断（けんこうしんだん） medical check‑up  
+2092. 生活習慣病（せいかつしゅうかんびょう） penyakit gaya hidup  
+2093. 高血圧（こうけつあつ） hipertensi  
+2094. 糖尿病（とうにょうびょう） diabetes  
+2095. 心不全（しんふぜん） gagal jantung  
+2096. 肺炎（はいえん） pneumonia  
+2097. 腎不全（じんふぜん） gagal ginjal  
+2098. 脳卒中（のうそっちゅう） stroke  
+2099. 認知症（にんちしょう） demensia  
+2100. 精神疾患（せいしんしっかん） gangguan mental  
+
+2101. 精神科（せいしんか） psikiatri  
+2102. 心療内科（しんりょうないか） psikosomatik  
+2103. カウンセリング konseling  
+2104. 心理学（しんりがく） psikologi  
+2105. 心理療法（しんりりょうほう） terapi psikologis  
+2106. 認知行動療法（にんちこうどうりょうほう） CBT  
+2107. 精神分析（せいしんぶんせき） psikoanalisis  
+2108. ストレス stress  
+2109. 不安（ふあん） kecemasan  
+2110. 緊張（きんちょう） ketegangan mental  
+
+2111. うつ病（うつびょう） depresi  
+2112. 双極性障害（そうきょくせいしょうがい） bipolar  
+2113. 統合失調症（とうごうしっちょうしょう） skizofrenia  
+2114. パニック障害（パニックしょうがい） panic disorder  
+2115. 不眠症（ふみんしょう） insomnia  
+2116. 過食（かしょく） makan berlebihan  
+2117. 拒食（きょしょく） tidak mau makan  
+2118. 依存症（いぞんしょう） adiksi  
+2119. トラウマ trauma  
+2120. 恐怖症（きょうふしょう） fobia  
+
+2121. 感情（かんじょう） emosi  
+2122. 気分（きぶん） mood  
+2123. 思考（しこう） pikiran  
+2124. 行動（こうどう） perilaku  
+2125. 習慣（しゅうかん） kebiasaan  
+2126. 性格（せいかく） kepribadian  
+2127. 自尊心（じそんしん） harga diri  
+2128. 自信（じしん） kepercayaan diri  
+2129. 意欲（いよく） motivasi  
+2130. 集中力（しゅうちゅうりょく） fokus  
+
+2131. 判断力（はんだんりょく） kemampuan menilai  
+2132. 記憶力（きおくりょく） daya ingat  
+2133. 想像力（そうぞうりょく） imajinasi  
+2134. 直感（ちょっかん） intuisi  
+2135. 意識（いしき） kesadaran  
+2136. 無意識（むいしき） bawah sadar  
+2137. 本能（ほんのう） insting  
+2138. 欲求（よっきゅう） keinginan  
+2139. 欲望（よくぼう） hasrat  
+2140. 衝動（しょうどう） impuls  
+
+2141. 判断（はんだん） penilaian  
+2142. 決断（けつだん） keputusan  
+2143. 選択（せんたく） pilihan  
+2144. 行動力（こうどうりょく） kemampuan bertindak  
+2145. 忍耐（にんたい） ketahanan mental  
+2146. 根気（こんき） ketekunan  
+2147. 努力（どりょく） usaha  
+2148. 継続（けいぞく） konsistensi  
+2149. 習得（しゅうとく） penguasaan  
+2150. 成長（せいちょう） perkembangan  
+
+2151. 目標（もくひょう） tujuan  
+2152. 計画（けいかく） rencana  
+2153. 実行（じっこう） eksekusi  
+2154. 達成（たっせい） pencapaian  
+2155. 成功（せいこう） keberhasilan  
+2156. 失敗（しっぱい） kegagalan  
+2157. 改善（かいぜん） perbaikan  
+2158. 反省（はんせい） introspeksi  
+2159. 挑戦（ちょうせん） tantangan  
+2160. 克服（こくふく） mengatasi  
+
+2161. 影響（えいきょう） pengaruh  
+2162. 刺激（しげき） rangsangan  
+2163. 反応（はんのう） respons  
+2164. 適応（てきおう） adaptasi  
+2165. 同調（どうちょう） konformitas  
+2166. 協調（きょうちょう） kerja sama  
+2167. 対立（たいりつ） konflik  
+2168. 調和（ちょうわ） harmoni  
+2169. 信頼（しんらい） kepercayaan  
+2170. 尊重（そんちょう） menghargai  
+
+2171. 説得（せっとく） persuasi  
+2172. 主張（しゅちょう） menyatakan pendapat  
+2173. 反論（はんろん） bantahan  
+2174. 議論（ぎろん） debat  
+2175. 相談（そうだん） konsultasi  
+2176. 助言（じょげん） nasihat  
+2177. 応援（おうえん） dukungan  
+2178. 励まし（はげまし） penyemangat  
+2179. 協力（きょうりょく） kolaborasi  
+2180. 仲裁（ちゅうさい） mediasi  
+
+2181. 人間関係（にんげんかんけい） hubungan antar manusia  
+2182. 家族関係（かぞくかんけい） hubungan keluarga  
+2183. 友人関係（ゆうじんかんけい） hubungan pertemanan  
+2184. 職場関係（しょくばかんけい） hubungan kerja  
+2185. 恋愛関係（れんあいかんけい） hubungan romantis  
+2186. 信頼関係（しんらいかんけい） hubungan saling percaya  
+2187. 対人スキル（たいじんスキル） interpersonal skill  
+2188. コミュニケーション komunikasi  
+2189. 表現（ひょうげん） ekspresi  
+2190. 感情表現（かんじょうひょうげん） ekspresi emosi  
+
+2191. 会話（かいわ） percakapan  
+2192. 発言（はつげん） ucapan  
+2193. 返事（へんじ） jawaban  
+2194. 質問（しつもん） pertanyaan  
+2195. 説明（せつめい） penjelasan  
+2196. 伝達（でんたつ） penyampaian  
+2197. 報告（ほうこく） laporan  
+2198. 連絡（れんらく） menghubungi  
+2199. 相談（そうだん） konsultasi  
+2200. 言い訳（いいわけ） alasan / excuse  
+
+2201. 言い方（いいかた） cara berbicara  
+2202. 話し方（はなしかた） cara menyampaikan  
+2203. 伝え方（つたえかた） cara menyampaikan pesan  
+2204. 表現方法（ひょうげんほうほう） metode ekspresi  
+2205. 語彙力（ごいりょく） kekayaan kosakata  
+2206. 文法（ぶんぽう） tata bahasa  
+2207. 発音（はつおん） pengucapan  
+2208. アクセント aksen  
+2209. 抑揚（よくよう） intonasi  
+2210. 声量（せいりょう） volume suara  
+
+2211. 声質（せいしつ） kualitas suara  
+2212. 話題（わだい） topik pembicaraan  
+2213. 論点（ろんてん） poin utama  
+2214. 要点（ようてん） inti pembahasan  
+2215. 主旨（しゅし） pokok pikiran  
+2216. 結論（けつろん） kesimpulan  
+2217. 根拠（こんきょ） dasar argumen  
+2218. 例示（れいじ） pemberian contoh  
+2219. 説明（せつめい） penjelasan  
+2220. 補足（ほそく） tambahan  
+
+2221. 強調（きょうちょう） penekanan  
+2222. 省略（しょうりゃく） penghilangan  
+2223. 要約（ようやく） ringkasan  
+2224. 概要（がいよう） gambaran umum  
+2225. 詳細（しょうさい） detail  
+2226. 検討（けんとう） pertimbangan  
+2227. 参考（さんこう） referensi  
+2228. 引用（いんよう） kutipan  
+2229. 例外（れいがい） pengecualian  
+2230. 比較（ひかく） perbandingan  
+
+2231. 対比（たいひ） kontras  
+2232. 分類（ぶんるい） klasifikasi  
+2233. 分析（ぶんせき） analisis  
+2234. 解釈（かいしゃく） interpretasi  
+2235. 評価（ひょうか） evaluasi  
+2236. 批判（ひはん） kritik  
+2237. 指摘（してき） penunjukan kesalahan  
+2238. 反論（はんろん） bantahan  
+2239. 議論（ぎろん） diskusi  
+2240. 討論（とうろん） debat formal  
+
+2241. 会議（かいぎ） rapat  
+2242. 打ち合わせ（うちあわせ） meeting persiapan  
+2243. 相談（そうだん） konsultasi  
+2244. 提案（ていあん） usulan  
+2245. 要求（ようきゅう） tuntutan  
+2246. 依頼（いらい） permintaan  
+2247. 報告（ほうこく） laporan  
+2248. 連絡（れんらく） komunikasi  
+2249. 通知（つうち） pemberitahuan  
+2250. 発表（はっぴょう） presentasi  
+
+2251. 宣言（せんげん） deklarasi  
+2252. 主張（しゅちょう） pernyataan pendapat  
+2253. 説得（せっとく） persuasi  
+2254. 説明責任（せつめいせきにん） akuntabilitas  
+2255. 合意（ごうい） kesepakatan  
+2256. 契約（けいやく） kontrak  
+2257. 条件（じょうけん） syarat  
+2258. 規約（きやく） ketentuan  
+2259. 規則（きそく） aturan  
+2260. 法律（ほうりつ） hukum  
+
+2261. 条例（じょうれい） peraturan daerah  
+2262. 憲法（けんぽう） konstitusi  
+2263. 権利（けんり） hak  
+2264. 義務（ぎむ） kewajiban  
+2265. 罰則（ばっそく） sanksi  
+2266. 違反（いはん） pelanggaran  
+2267. 遵守（じゅんしゅ） kepatuhan  
+2268. 許可（きょか） izin  
+2269. 禁止（きんし） larangan  
+2270. 制限（せいげん） pembatasan  
+
+2271. 管理（かんり） pengelolaan  
+2272. 統制（とうせい） pengendalian  
+2273. 監督（かんとく） supervisi  
+2274. 監視（かんし） pemantauan  
+2275. 指導（しどう） bimbingan  
+2276. 支援（しえん） dukungan  
+2277. 援助（えんじょ） bantuan  
+2278. 協力（きょうりょく） kerja sama  
+2279. 連携（れんけい） koordinasi  
+2280. 共同（きょうどう） kolaborasi  
+
+2281. 組織（そしき） organisasi  
+2282. 団体（だんたい） kelompok  
+2283. 協会（きょうかい） asosiasi  
+2284. 企業（きぎょう） perusahaan  
+2285. 会社（かいしゃ） perusahaan  
+2286. 部署（ぶしょ） divisi  
+2287. 役職（やくしょく） jabatan  
+2288. 責任者（せきにんしゃ） penanggung jawab  
+2289. 担当者（たんとうしゃ） orang yang bertugas  
+2290. 関係者（かんけいしゃ） pihak terkait  
+
+2291. 社員（しゃいん） karyawan  
+2292. 従業員（じゅうぎょういん） pekerja  
+2293. 上司（じょうし） atasan  
+2294. 部下（ぶか） bawahan  
+2295. 同僚（どうりょう） rekan kerja  
+2296. 先輩（せんぱい） senior  
+2297. 後輩（こうはい） junior  
+2298. 面接（めんせつ） wawancara  
+2299. 採用（さいよう） perekrutan  
+2300. 研修（けんしゅう） pelatihan  
+
+2301. 研修生（けんしゅうせい） trainee  
+2302. 見習い（みならい） magang  
+2303. 実習（じっしゅう） praktik  
+2304. 実務（じつむ） pekerjaan praktis  
+2305. 資格（しかく） kualifikasi  
+2306. 免許（めんきょ） lisensi  
+2307. 証明書（しょうめいしょ） sertifikat  
+2308. 履歴書（りれきしょ） CV  
+2309. 職務経歴書（しょくむけいれきしょ） riwayat pekerjaan  
+2310. 志望動機（しぼうどうき） motivasi melamar  
+
+2311. 勤務時間（きんむじかん） jam kerja  
+2312. 休憩時間（きゅうけいじかん） waktu istirahat  
+2313. 残業（ざんぎょう） lembur  
+2314. 深夜勤務（しんやきんむ） shift malam  
+2315. 休日出勤（きゅうじつしゅっきん） kerja di hari libur  
+2316. 有給休暇（ゆうきゅうきゅうか） cuti berbayar  
+2317. 無給休暇（むきゅうきゅうか） cuti tidak berbayar  
+2318. 育休（いくきゅう） cuti melahirkan  
+2319. 産休（さんきゅう） cuti bersalin  
+2320. 介護休暇（かいごきゅうか） cuti merawat keluarga  
+
+2321. 給料（きゅうりょう） gaji  
+2322. 月給（げっきゅう） gaji bulanan  
+2323. 年収（ねんしゅう） pendapatan tahunan  
+2324. 手当（てあて） tunjangan  
+2325. 交通費（こうつうひ） biaya transport  
+2326. 昇給（しょうきゅう） kenaikan gaji  
+2327. 賞与（しょうよ） bonus  
+2328. 福利厚生（ふくりこうせい） benefit karyawan  
+2329. 社会保険（しゃかいほけん） asuransi sosial  
+2330. 年金（ねんきん） pensiun  
+
+2331. 労働条件（ろうどうじょうけん） kondisi kerja  
+2332. 労働環境（ろうどうかんきょう） lingkungan kerja  
+2333. 職場環境（しょくばかんきょう） suasana kerja  
+2334. 職場改善（しょくばかいぜん） perbaikan lingkungan kerja  
+2335. ハラスメント pelecehan  
+2336. パワハラ power harassment  
+2337. セクハラ sexual harassment  
+2338. モラハラ moral harassment  
+2339. トラブル masalah  
+2340. 事故（じこ） kecelakaan  
+
+2341. 苦情（くじょう） keluhan  
+2342. クレーム komplain  
+2343. 対応（たいおう） penanganan  
+2344. 解決（かいけつ） penyelesaian  
+2345. 改善（かいぜん） perbaikan  
+2346. 再発防止（さいはつぼうし） pencegahan terulang  
+2347. 報告書（ほうこくしょ） laporan tertulis  
+2348. 連絡事項（れんらくじこう） hal‑hal penting  
+2349. 注意事項（ちゅういじこう） poin perhatian  
+2350. 規則（きそく） aturan  
+
+2351. 規定（きてい） ketentuan  
+2352. 方針（ほうしん） kebijakan  
+2353. 目標（もくひょう） target  
+2354. 計画（けいかく） rencana  
+2355. 戦略（せんりゃく） strategi  
+2356. 戦術（せんじゅつ） taktik  
+2357. 実行（じっこう） eksekusi  
+2358. 達成（たっせい） pencapaian  
+2359. 成果（せいか） hasil  
+2360. 効率（こうりつ） efisiensi  
+
+2361. 効率化（こうりつか） efisiensi proses  
+2362. 最適化（さいてきか） optimisasi  
+2363. 改良（かいりょう） peningkatan  
+2364. 改造（かいぞう） modifikasi  
+2365. 分析（ぶんせき） analisis  
+2366. 評価（ひょうか） evaluasi  
+2367. 検証（けんしょう） verifikasi  
+2368. 調査（ちょうさ） investigasi  
+2369. 監査（かんさ） audit  
+2370. 記録（きろく） pencatatan  
+
+2371. 保存（ほぞん） penyimpanan  
+2372. 管理（かんり） manajemen  
+2373. 整理（せいり） merapikan  
+2374. 整頓（せいとん） menata  
+2375. 清掃（せいそう） membersihkan  
+2376. 清潔（せいけつ） kebersihan  
+2377. しつけ disiplin  
+2378. 5S（ごエス） metode 5S Jepang  
+2379. 品質（ひんしつ） kualitas  
+2380. 品質管理（ひんしつかんり） quality control  
+
+2381. 不良品（ふりょうひん） barang cacat  
+2382. 欠陥（けっかん） defect  
+2383. 故障（こしょう） kerusakan  
+2384. 修理（しゅうり） perbaikan  
+2385. 点検（てんけん） inspeksi  
+2386. メンテナンス maintenance  
+2387. 稼働（かどう） beroperasi  
+2388. 停止（ていし） berhenti  
+2389. 稼働率（かどうりつ） tingkat operasi  
+2390. 生産性（せいさんせい） produktivitas  
+
+2391. 在庫（ざいこ） stok  
+2392. 在庫管理（ざいこかんり） manajemen stok  
+2393. 発注（はっちゅう） pemesanan  
+2394. 納品（のうひん） pengiriman barang  
+2395. 出荷（しゅっか） pengiriman keluar  
+2396. 輸送（ゆそう） transportasi  
+2397. 配送（はいそう） distribusi  
+2398. 物流（ぶつりゅう） logistik  
+2399. 供給（きょうきゅう） suplai  
+2400. 需要（じゅよう） permintaan  
+
+2401. 売買（ばいばい） jual beli  
+2402. 売上（うりあげ） penjualan  
+2403. 売れ行き（うれゆき） laju penjualan  
+2404. 販売（はんばい） penjualan (formal)  
+2405. 小売（こうり） retail  
+2406. 卸売（おろしうり） grosir  
+2407. 仕入れ（しいれ） pembelian stok  
+2408. 在庫切れ（ざいこぎれ） stok habis  
+2409. 再入荷（さいにゅうか） restock  
+2410. 商品（しょうひん） produk  
+
+2411. 製品（せいひん） barang jadi  
+2412. 原材料（げんざいりょう） bahan baku  
+2413. 部品（ぶひん） komponen  
+2414. 資材（しざい） material  
+2415. 品質（ひんしつ） kualitas  
+2416. 品質保証（ひんしつほしょう） quality assurance  
+2417. 品質検査（ひんしつけんさ） quality inspection  
+2418. 不良（ふりょう） cacat  
+2419. 欠陥品（けっかんひん） barang rusak  
+2420. 修理依頼（しゅうりいらい） permintaan perbaikan  
+
+2421. 返品（へんぴん） pengembalian barang  
+2422. 返金（へんきん） refund  
+2423. 交換（こうかん） penukaran  
+2424. 保証（ほしょう） garansi  
+2425. 保証期間（ほしょうきかん） masa garansi  
+2426. 契約書（けいやくしょ） kontrak tertulis  
+2427. 見積書（みつもりしょ） quotation  
+2428. 請求書（せいきゅうしょ） invoice  
+2429. 領収書（りょうしゅうしょ） kwitansi  
+2430. 発注書（はっちゅうしょ） purchase order  
+
+2431. 商談（しょうだん） negosiasi bisnis  
+2432. 取引先（とりひきさき） mitra bisnis  
+2433. 顧客（こきゃく） pelanggan  
+2434. 消費者（しょうひしゃ） konsumen  
+2435. 需要（じゅよう） permintaan  
+2436. 供給（きょうきゅう） penawaran  
+2437. 市場（しじょう） pasar  
+2438. 市場調査（しじょうちょうさ） riset pasar  
+2439. 競争（きょうそう） persaingan  
+2440. 競合（きょうごう） kompetitor  
+
+2441. 宣伝（せんでん） promosi  
+2442. 広告（こうこく） iklan  
+2443. PR（ピーアール） public relations  
+2444. マーケティング marketing  
+2445. ブランド brand  
+2446. ブランド力（ブランドりょく） brand power  
+2447. 知名度（ちめいど） tingkat dikenal  
+2448. 評判（ひょうばん） reputasi  
+2449. 人気（にんき） popularitas  
+2450. 話題性（わだいせい） daya viral  
+
+2451. キャンペーン campaign  
+2452. 割引（わりびき） diskon  
+2453. 特売（とくばい） obral  
+2454. セール sale  
+2455. クーポン kupon  
+2456. ポイント kartu poin  
+2457. 会員（かいいん） member  
+2458. 会員登録（かいいんとうろく） registrasi member  
+2459. 会員限定（かいいんげんてい） khusus member  
+2460. 特典（とくてん） benefit  
+
+2461. 支払い（しはらい） pembayaran  
+2462. 現金（げんきん） cash  
+2463. クレジットカード kartu kredit  
+2464. デビットカード kartu debit  
+2465. 電子マネー uang elektronik  
+2466. 口座振替（こうざふりかえ） auto‑debit  
+2467. 振込（ふりこみ） transfer bank  
+2468. 分割払い（ぶんかつばらい） cicilan  
+2469. 一括払い（いっかつばらい） bayar sekaligus  
+2470. 領収（りょうしゅう） penerimaan pembayaran  
+
+2471. 経営（けいえい） manajemen bisnis  
+2472. 経営者（けいえいしゃ） pemilik bisnis  
+2473. 経営戦略（けいえいせんりゃく） strategi bisnis  
+2474. 経営計画（けいえいけいかく） business plan  
+2475. 事業（じぎょう） usaha  
+2476. 事業拡大（じぎょうかくだい） ekspansi bisnis  
+2477. 起業（きぎょう） memulai usaha  
+2478. 創業（そうぎょう） pendirian bisnis  
+2479. 投資（とうし） investasi  
+2480. 資金（しきん） modal  
+
+2481. 資金調達（しきんちょうたつ） pendanaan  
+2482. 株式（かぶしき） saham  
+2483. 株主（かぶぬし） pemegang saham  
+2484. 株価（かぶか） harga saham  
+2485. 利益（りえき） profit  
+2486. 損失（そんしつ） kerugian  
+2487. 収益（しゅうえき） pendapatan  
+2488. 支出（ししゅつ） pengeluaran  
+2489. 経費（けいひ） biaya operasional  
+2490. 予算（よさん） anggaran  
+
+2491. 決算（けっさん） laporan keuangan  
+2492. 会計（かいけい） akuntansi  
+2493. 財務（ざいむ） keuangan  
+2494. 財務諸表（ざいむしょひょう） laporan finansial  
+2495. 監査（かんさ） audit  
+2496. 税金（ぜいきん） pajak  
+2497. 所得税（しょとくぜい） pajak penghasilan  
+2498. 消費税（しょうひぜい） pajak konsumsi  
+2499. 税務署（ぜいむしょ） kantor pajak  
+2500. 納税（のうぜい） pembayaran pajak  
+
+2501. 供給網（きょうきゅうもう） supply chain  
+2502. サプライチェーン supply chain (loanword)  
+2503. 流通（りゅうつう） distribusi barang  
+2504. 輸送費（ゆそうひ） biaya transportasi  
+2505. 配送網（はいそうもう） jaringan distribusi  
+2506. 倉庫（そうこ） gudang  
+2507. 倉庫管理（そうこかんり） manajemen gudang  
+2508. 保管（ほかん） penyimpanan  
+2509. 在庫補充（ざいこほじゅう） restock  
+2510. 入庫（にゅうこ） barang masuk  
+
+2511. 出庫（しゅっこ） barang keluar  
+2512. 仕分け（しわけ） sortir  
+2513. 梱包（こんぽう） packing  
+2514. 包装（ほうそう） pengemasan  
+2515. 荷物（にもつ） paket / barang  
+2516. 荷物追跡（にもつついせき） tracking paket  
+2517. 配達（はいたつ） pengantaran  
+2518. 宅配（たくはい） delivery ke rumah  
+2519. 集荷（しゅうか） pickup barang  
+2520. 輸出入（ゆしゅつにゅう） ekspor-impor  
+
+2521. 通関（つうかん） bea cukai  
+2522. 関税（かんぜい） tarif bea  
+2523. 税関（ぜいかん） kantor bea cukai  
+2524. 輸入許可（ゆにゅうきょか） izin impor  
+2525. 輸出許可（ゆしゅつきょか） izin ekspor  
+2526. 国際便（こくさいびん） pengiriman internasional  
+2527. 航空便（こうくうびん） pengiriman udara  
+2528. 船便（ふなびん） pengiriman laut  
+2529. 陸送（りくそう） pengiriman darat  
+2530. 物流センター（ぶつりゅうセンター） pusat logistik  
+
+2531. 運送会社（うんそうがいしゃ） perusahaan transportasi  
+2532. 配送業者（はいそうぎょうしゃ） kurir  
+2533. ドライバー driver  
+2534. 運転手（うんてんしゅ） sopir  
+2535. 走行距離（そうこうきょり） jarak tempuh  
+2536. 積載量（せきさいりょう） kapasitas muatan  
+2537. 荷台（にだい） bak muatan  
+2538. フォークリフト forklift  
+2539. クレーン crane  
+2540. トレーラー trailer  
+
+2541. 運賃（うんちん） ongkos kirim  
+2542. 送料（そうりょう） biaya pengiriman  
+2543. 手数料（てすうりょう） biaya administrasi  
+2544. 保険料（ほけんりょう） biaya asuransi  
+2545. 輸送保険（ゆそうほけん） asuransi pengiriman  
+2546. 紛失（ふんしつ） kehilangan  
+2547. 破損（はそん） kerusakan barang  
+2548. 遅延（ちえん） keterlambatan  
+2549. 配送状況（はいそうじょうきょう） status pengiriman  
+2550. 到着予定（とうちゃくよてい） estimasi tiba  
+
+2551. 物流効率（ぶつりゅうこうりつ） efisiensi logistik  
+2552. 最適ルート（さいてきルート） rute optimal  
+2553. 配送計画（はいそうけいかく） rencana distribusi  
+2554. 需要予測（じゅようよそく） prediksi permintaan  
+2555. 在庫最適化（ざいこさいてきか） optimisasi stok  
+2556. 自動化（じどうか） otomatisasi  
+2557. 無人化（むじんか） tanpa operator  
+2558. AI管理（エーアイかんり） manajemen berbasis AI  
+2559. IoT機器（アイオーティーきき） perangkat IoT  
+2560. スマート物流 smart logistics  
+
+2561. 交通（こうつう） lalu lintas  
+2562. 渋滞（じゅうたい） macet  
+2563. 交通量（こうつうりょう） volume lalu lintas  
+2564. 信号機（しんごうき） lampu lalu lintas  
+2565. 横断歩道（おうだんほどう） zebra cross  
+2566. 歩道（ほどう） trotoar  
+2567. 車道（しゃどう） jalur kendaraan  
+2568. 車線（しゃせん） lajur  
+2569. 追い越し（おいこし） menyalip  
+2570. 速度制限（そくどせいげん） batas kecepatan  
+
+2571. 違反切符（いはんきっぷ） surat tilang  
+2572. 交通違反（こうつういはん） pelanggaran lalu lintas  
+2573. 事故（じこ） kecelakaan  
+2574. 衝突（しょうとつ） tabrakan  
+2575. 接触（せっしょく） senggolan  
+2576. 故障車（こしょうしゃ） mobil rusak  
+2577. レッカー車 tow truck  
+2578. 救急車（きゅうきゅうしゃ） ambulans  
+2579. 消防車（しょうぼうしゃ） mobil pemadam  
+2580. パトカー mobil polisi  
+
+2581. 道路標識（どうろひょうしき） rambu jalan  
+2582. 一方通行（いっぽうつうこう） satu arah  
+2583. 通行止め（つうこうどめ） jalan ditutup  
+2584. 迂回（うかい） jalan memutar  
+2585. 高速道路（こうそくどうろ） jalan tol  
+2586. 料金所（りょうきんじょ） gerbang tol  
+2587. サービスエリア rest area  
+2588. 駐車場（ちゅうしゃじょう） tempat parkir  
+2589. 駐輪場（ちゅうりんじょう） parkir sepeda  
+2590. 駐車禁止（ちゅうしゃきんし） dilarang parkir  
+
+2591. 運転免許（うんてんめんきょ） SIM  
+2592. 初心者マーク（しょしんしゃマーク） tanda pengemudi baru  
+2593. ゴールド免許 SIM emas  
+2594. 運転技術（うんてんぎじゅつ） skill mengemudi  
+2595. 安全運転（あんぜんうんてん） mengemudi aman  
+2596. 危険運転（きけんうんてん） reckless driving  
+2597. 同乗者（どうじょうしゃ） penumpang  
+2598. シートベルト sabuk pengaman  
+2599. ヘルメット helm  
+2600. 交通安全（こうつうあんぜん） keselamatan lalu lintas  
+
+2601. 旅行（りょこう） perjalanan  
+2602. 観光（かんこう） pariwisata  
+2603. 観光地（かんこうち） tempat wisata  
+2604. 名所（めいしょ） tempat terkenal  
+2605. 観光名所（かんこうめいしょ） objek wisata  
+2606. 観光案内（かんこうあんない） informasi wisata  
+2607. 観光客（かんこうきゃく） turis  
+2608. 旅行者（りょこうしゃ） pelancong  
+2609. 旅程（りょてい） itinerary  
+2610. 日程（にってい） jadwal perjalanan  
+
+2611. 予約（よやく） reservasi  
+2612. 宿泊（しゅくはく） menginap  
+2613. 宿泊施設（しゅくはくしせつ） akomodasi  
+2614. ホテル hotel  
+2615. 旅館（りょかん） penginapan tradisional  
+2616. 民宿（みんしゅく） guesthouse  
+2617. ゲストハウス guesthouse  
+2618. カプセルホテル capsule hotel  
+2619. チェックイン check‑in  
+2620. チェックアウト check‑out  
+
+2621. 部屋（へや） kamar  
+2622. 個室（こしつ） kamar pribadi  
+2623. 相部屋（あいべや） kamar bersama  
+2624. 禁煙室（きんえんしつ） kamar non‑smoking  
+2625. 喫煙室（きつえんしつ） kamar smoking  
+2626. 宿泊料金（しゅくはくりょうきん） biaya menginap  
+2627. 追加料金（ついかりょうきん） biaya tambahan  
+2628. 朝食付き（ちょうしょくつき） termasuk sarapan  
+2629. 素泊まり（すどまり） tanpa makan  
+2630. 宿泊予約（しゅくはくよやく） booking hotel  
+
+2631. 交通手段（こうつうしゅだん） transportasi  
+2632. 電車（でんしゃ） kereta  
+2633. 新幹線（しんかんせん） kereta cepat  
+2634. 地下鉄（ちかてつ） subway  
+2635. バス bus  
+2636. タクシー taksi  
+2637. レンタカー rental mobil  
+2638. 自転車（じてんしゃ） sepeda  
+2639. 徒歩（とほ） berjalan kaki  
+2640. 乗り換え（のりかえ） pindah kereta/bus  
+
+2641. 乗車券（じょうしゃけん） tiket naik  
+2642. 定期券（ていきけん） kartu langganan  
+2643. 回数券（かいすうけん） tiket bundel  
+2644. 片道（かたみち） sekali jalan  
+2645. 往復（おうふく） pulang‑pergi  
+2646. 料金（りょうきん） tarif  
+2647. 運賃（うんちん） ongkos  
+2648. 交通費（こうつうひ） biaya transport  
+2649. 時刻表（じこくひょう） jadwal keberangkatan  
+2650. 終点（しゅうてん） terminal akhir  
+
+2651. 出発（しゅっぱつ） keberangkatan  
+2652. 到着（とうちゃく） kedatangan  
+2653. 遅延（ちえん） keterlambatan  
+2654. 運休（うんきゅう） pembatalan perjalanan  
+2655. 経由（けいゆ） lewat / transit  
+2656. 直行（ちょっこう） langsung  
+2657. 乗車（じょうしゃ） naik kendaraan  
+2658. 下車（げしゃ） turun kendaraan  
+2659. 車内（しゃない） di dalam kendaraan  
+2660. 車外（しゃがい） di luar kendaraan  
+
+2661. 空港（くうこう） bandara  
+2662. 飛行機（ひこうき） pesawat  
+2663. 搭乗（とうじょう） boarding  
+2664. 搭乗券（とうじょうけん） boarding pass  
+2665. 手荷物（てにもつ） barang bawaan  
+2666. 預け荷物（あずけにもつ） bagasi  
+2667. 機内持ち込み（きないもちこみ） cabin baggage  
+2668. 出国（しゅっこく） keluar negara  
+2669. 入国（にゅうこく） masuk negara  
+2670. 税関申告（ぜいかんしんこく） deklarasi bea cukai  
+
+2671. 観光スポット spot wisata  
+2672. 名物（めいぶつ） makanan khas  
+2673. 郷土料理（きょうどりょうり） masakan daerah  
+2674. 食べ歩き（たべあるき） wisata kuliner  
+2675. 屋台（やたい） street food  
+2676. お土産（おみやげ） oleh‑oleh  
+2677. 名産品（めいさんひん） produk khas daerah  
+2678. 特産品（とくさんひん） produk lokal  
+2679. 工芸品（こうげいひん） kerajinan  
+2680. 伝統文化（でんとうぶんか） budaya tradisional  
+
+2681. 祭り（まつり） festival  
+2682. 花火大会（はなびたいかい） festival kembang api  
+2683. 神社（じんじゃ） kuil Shinto  
+2684. 寺（てら） kuil Buddha  
+2685. 城（しろ） kastil  
+2686. 博物館（はくぶつかん） museum  
+2687. 美術館（びじゅつかん） galeri seni  
+2688. 水族館（すいぞくかん） akuarium  
+2689. 動物園（どうぶつえん） kebun binatang  
+2690. 遊園地（ゆうえんち） taman hiburan  
+
+2691. 温泉（おんせん） pemandian air panas  
+2692. 露天風呂（ろてんぶろ） onsen outdoor  
+2693. サウナ sauna  
+2694. 休憩所（きゅうけいじょ） rest area  
+2695. 観光ガイド（かんこうガイド） pemandu wisata  
+2696. ガイドツアー guided tour  
+2697. 自由行動（じゆうこうどう） waktu bebas  
+2698. 団体旅行（だんたいりょこう） tour rombongan  
+2699. 個人旅行（こじんりょこう） solo travel  
+2700. 周遊（しゅうゆう） berkeliling  
+
+2701. 宿泊客（しゅくはくきゃく） tamu hotel  
+2702. 受付（うけつけ） resepsionis  
+2703. フロント front desk  
+2704. 係員（かかりいん） petugas  
+2705. 案内係（あんないがかり） petugas informasi  
+2706. 清掃員（せいそういん） petugas kebersihan  
+2707. ルームサービス room service  
+2708. 宿泊税（しゅくはくぜい） pajak penginapan  
+2709. 宿泊証明書（しゅくはくしょうめいしょ） bukti menginap  
+2710. 宿泊名簿（しゅくはくめいぼ） daftar tamu  
+
+2711. 旅行代理店（りょこうだいりてん） agen travel  
+2712. ツアー会社（ツアーがいしゃ） perusahaan tour  
+2713. パッケージツアー paket wisata  
+2714. 団体割引（だんたいわりびき） diskon rombongan  
+2715. 早割（はやわり） early bird  
+2716. 直前割（ちょくぜんわり） last minute discount  
+2717. 旅行保険（りょこうほけん） asuransi perjalanan  
+2718. 海外旅行保険（かいがいりょこうほけん） asuransi luar negeri  
+2719. キャンセル料（キャンセルりょう） biaya pembatalan  
+2720. 変更手数料（へんこうてすうりょう） biaya perubahan  
+
+2721. 観光案内所（かんこうあんないじょ） tourist information center  
+2722. 地図（ちず） peta  
+2723. ガイドブック guidebook  
+2724. パンフレット brosur  
+2725. 観光ルート（かんこうルート） rute wisata  
+2726. 名勝（めいしょう） tempat bersejarah  
+2727. 史跡（しせき） situs sejarah  
+2728. 文化財（ぶんかざい） warisan budaya  
+2729. 世界遺産（せかいいさん） world heritage  
+2730. 国立公園（こくりつこうえん） taman nasional  
+
+2731. 自然保護区（しぜんほごく） kawasan konservasi  
+2732. 展望台（てんぼうだい） dek observasi  
+2733. 展望（てんぼう） pemandangan dari ketinggian  
+2734. 絶景（ぜっけい） pemandangan luar biasa  
+2735. 名景（めいけい） pemandangan terkenal  
+2736. 景観（けいかん） lanskap  
+2737. 風情（ふぜい） suasana khas  
+2738. 雰囲気（ふんいき） atmosfer  
+2739. 見どころ（みどころ） hal menarik  
+2740. 名物料理（めいぶつりょうり） makanan khas daerah  
+
+2741. 食文化（しょくぶんか） budaya kuliner  
+2742. 郷土料理（きょうどりょうり） masakan lokal  
+2743. 名産（めいさん） produk khas  
+2744. 特産（とくさん） produk unggulan  
+2745. 地酒（じざけ） sake lokal  
+2746. 試飲（しいん） tasting minuman  
+2747. 試食（ししょく） tasting makanan  
+2748. 食べ放題（たべほうだい） all‑you‑can‑eat  
+2749. 飲み放題（のみほうだい） all‑you‑can‑drink  
+2750. 居酒屋（いざかや） bar Jepang  
+
+2751. 料理店（りょうりてん） restoran  
+2752. 食堂（しょくどう） kantin  
+2753. 屋台（やたい） street food  
+2754. カフェ café  
+2755. 喫茶店（きっさてん） kedai kopi  
+2756. ファミレス family restaurant  
+2757. 定食屋（ていしょくや） restoran set menu  
+2758. 焼肉屋（やきにくや） restoran yakiniku  
+2759. 寿司屋（すしや） restoran sushi  
+2760. うどん屋（うどんや） restoran udon  
+
+2761. そば屋（そばや） restoran soba  
+2762. ラーメン屋（ラーメンや） restoran ramen  
+2763. お好み焼き屋（おこのみやきや） okonomiyaki shop  
+2764. たこ焼き屋（たこやきや） takoyaki shop  
+2765. 海鮮料理（かいせんりょうり） masakan seafood  
+2766. 和食（わしょく） makanan Jepang  
+2767. 洋食（ようしょく） makanan barat  
+2768. 中華料理（ちゅうかりょうり） makanan Cina  
+2769. 韓国料理（かんこくりょうり） makanan Korea  
+2770. エスニック料理 masakan etnik  
+
+2771. 料理長（りょうりちょう） head chef  
+2772. シェフ chef  
+2773. 調理師（ちょうりし） juru masak  
+2774. 店員（てんいん） pegawai toko/restoran  
+2775. ウェイター waiter  
+2776. ウェイトレス waitress  
+2777. 接客（せっきゃく） melayani pelanggan  
+2778. 会計（かいけい） pembayaran  
+2779. 伝票（でんぴょう） nota  
+2780. 領収書（りょうしゅうしょ） kwitansi  
+
+2781. 混雑（こんざつ） ramai  
+2782. 行列（ぎょうれつ） antrean  
+2783. 待ち時間（まちじかん） waktu tunggu  
+2784. 満席（まんせき） penuh  
+2785. 空席（くうせき） kursi kosong  
+2786. 予約必須（よやくひっす） wajib reservasi  
+2787. 禁煙（きんえん） dilarang merokok  
+2788. 喫煙可（きつえんか） boleh merokok  
+2789. 持ち帰り（もちかえり） take‑out  
+2790. 出前（でまえ） delivery makanan  
+
+2791. 支払い方法（しはらいほうほう） metode pembayaran  
+2792. 現金払い（げんきんばらい） bayar cash  
+2793. カード払い（カードばらい） bayar kartu  
+2794. 電子決済（でんしけっさい） pembayaran digital  
+2795. 割り勘（わりかん） patungan  
+2796. ごちそうする mentraktir  
+2797. ごちそうになる ditraktir  
+2798. 追加注文（ついかちゅうもん） order tambahan  
+2799. 注文変更（ちゅうもんへんこう） ubah pesanan  
+2800. 注文キャンセル pembatalan pesanan  
+
+2801. 旅行気分（りょこうきぶん） suasana liburan  
+2802. 旅先（たびさき） tempat tujuan  
+2803. 旅費（りょひ） biaya perjalanan  
+2804. 旅支度（たびじたく） persiapan perjalanan  
+2805. 荷造り（にづくり） packing barang  
+2806. 持ち物（もちもの） barang bawaan  
+2807. 必需品（ひつじゅひん） barang wajib  
+2808. 貴重品（きちょうひん） barang berharga  
+2809. 携帯品（けいたいひん） barang yang dibawa  
+2810. 手荷物検査（てにもつけんさ） pemeriksaan barang  
+
+2811. パスポート passport  
+2812. ビザ visa  
+2813. 身分証明書（みぶんしょうめいしょ） ID  
+2814. 保険証（ほけんしょう） kartu asuransi  
+2815. 航空券（こうくうけん） tiket pesawat  
+2816. 乗車券（じょうしゃけん） tiket transport  
+2817. 旅行日程（りょこうにってい） itinerary  
+2818. 旅の計画（たびのけいかく） rencana perjalanan  
+2819. 旅の目的（たびのもくてき） tujuan perjalanan  
+2820. 観光目的（かんこうもくてき） tujuan wisata  
+
+2821. 出発ロビー（しゅっぱつロビー） departure lobby  
+2822. 到着ロビー（とうちゃくロビー） arrival lobby  
+2823. 搭乗口（とうじょうぐち） boarding gate  
+2824. 手荷物受取所（てにもつうけとりじょ） baggage claim  
+2825. 税関（ぜいかん） bea cukai  
+2826. 入国審査（にゅうこくしんさ） imigrasi  
+2827. 出国審査（しゅっこくしんさ） pemeriksaan keluar  
+2828. 乗り継ぎ（のりつぎ） transit  
+2829. 直行便（ちょっこうびん） penerbangan langsung  
+2830. 経由便（けいゆびん） penerbangan transit  
+
+2831. 機内食（きないしょく） makanan pesawat  
+2832. 機内サービス（きないサービス） layanan pesawat  
+2833. 機内アナウンス（きないアナウンス） pengumuman pesawat  
+2834. 着陸（ちゃくりく） landing  
+2835. 離陸（りりく） take‑off  
+2836. 揺れ（ゆれ） turbulensi  
+2837. 気圧（きあつ） tekanan udara  
+2838. 酔い止め（よいどめ） obat anti‑mabuk  
+2839. 時差（じさ） perbedaan waktu  
+2840. 時差ぼけ（じさぼけ） jet lag  
+
+2841. 観光巡り（かんこうめぐり） sightseeing  
+2842. 散策（さんさく） jalan santai  
+2843. 街歩き（まちあるき） eksplorasi kota  
+2844. 名所巡り（めいしょめぐり） keliling tempat terkenal  
+2845. 食べ歩き（たべあるき） wisata kuliner  
+2846. 写真撮影（しゃしんさつえい） fotografi  
+2847. 記念撮影（きねんさつえい） foto kenangan  
+2848. 自撮り（じどり） selfie  
+2849. 風景写真（ふうけいしゃしん） foto pemandangan  
+2850. 夜景（やけい） pemandangan malam  
+
+2851. 観光バス（かんこうバス） bus wisata  
+2852. 周遊バス（しゅうゆうバス） bus keliling  
+2853. レンタサイクル rental sepeda  
+2854. 観光タクシー taksi wisata  
+2855. 遊覧船（ゆうらんせん） kapal wisata  
+2856. クルーズ cruise  
+2857. ロープウェイ ropeway  
+2858. ケーブルカー cable car  
+2859. 展望船（てんぼうせん） kapal observasi  
+2860. 観光列車（かんこうれっしゃ） kereta wisata  
+
+2861. 旅行記（りょこうき） catatan perjalanan  
+2862. 旅日記（たびにっき） diary perjalanan  
+2863. 思い出（おもいで） kenangan  
+2864. 記念品（きねんひん） souvenir  
+2865. 土産話（みやげばなし） cerita perjalanan  
+2866. 旅仲間（たびなかま） teman perjalanan  
+2867. 旅慣れ（たびなれ） pengalaman traveling  
+2868. 旅疲れ（たびづかれ） lelah perjalanan  
+2869. 旅先トラブル（たびさきトラブル） masalah saat traveling  
+2870. 道に迷う（みちにまよう） tersesat  
+
+2871. 迷子（まいご） tersesat (orang)  
+2872. 紛失届（ふんしつとどけ） laporan kehilangan  
+2873. 緊急連絡先（きんきゅうれんらくさき） kontak darurat  
+2874. 救急（きゅうきゅう） keadaan darurat  
+2875. 安全対策（あんぜんたいさく） langkah keamanan  
+2876. 危険区域（きけんくいき） area berbahaya  
+2877. 注意喚起（ちゅういかんき） peringatan  
+2878. 立入禁止（たちいりきんし） dilarang masuk  
+2879. 避難経路（ひなんけいろ） jalur evakuasi  
+2880. 非常口（ひじょうぐち） pintu darurat  
+
+2881. 旅行満足度（りょこうまんぞくど） tingkat kepuasan perjalanan  
+2882. 再訪（さいほう） kunjungan kembali  
+2883. 長期滞在（ちょうきたいざい） tinggal jangka panjang  
+2884. 短期滞在（たんきたいざい） tinggal singkat  
+2885. 移住（いじゅう） pindah tinggal  
+2886. 留学（りゅうがく） studi di luar negeri  
+2887. ワーキングホリデー working holiday  
+2888. 海外生活（かいがいせいかつ） hidup di luar negeri  
+2889. 国際交流（こくさいこうりゅう） pertukaran budaya  
+2890. 多文化理解（たぶんかりかい） pemahaman multikultural  
+
+2891. 外国語（がいこくご） bahasa asing  
+2892. 翻訳（ほんやく） terjemahan  
+2893. 通訳（つうやく） interpreter  
+2894. 語学力（ごがくりょく） kemampuan bahasa  
+2895. 語学学校（ごがくがっこう） sekolah bahasa  
+2896. 語学留学（ごがくりゅうがく） studi bahasa di luar negeri  
+2897. 国際感覚（こくさいかんかく） wawasan internasional  
+2898. 異文化（いぶんか） budaya asing  
+2899. 異文化交流（いぶんかこうりゅう） interaksi lintas budaya  
+2900. 異文化適応（いぶんかてきおう） adaptasi budaya  
+
+2901. 国籍（こくせき） kewarganegaraan  
+2902. 出身地（しゅっしんち） tempat asal  
+2903. 出身国（しゅっしんこく） negara asal  
+2904. 母国（ぼこく） negara asal / tanah air  
+2905. 在住（ざいじゅう） tinggal di  
+2906. 滞在（たいざい） menetap sementara  
+2907. 永住（えいじゅう） tinggal permanen  
+2908. 帰国（きこく） pulang ke negara asal  
+2909. 渡航（とこう） bepergian ke luar negeri  
+2910. 海外渡航（かいがいとこう） perjalanan internasional  
+
+2911. 国境（こっきょう） perbatasan negara  
+2912. 国境検査（こっきょうけんさ） pemeriksaan perbatasan  
+2913. 入国管理（にゅうこくかんり） imigrasi  
+2914. 出国管理（しゅっこくかんり） kontrol keluar  
+2915. 税関検査（ぜいかんけんさ） pemeriksaan bea cukai  
+2916. 申告書（しんこくしょ） formulir deklarasi  
+2917. 免税（めんぜい） bebas pajak  
+2918. 免税店（めんぜいてん） duty‑free shop  
+2919. 外貨（がいか） mata uang asing  
+2920. 為替（かわせ） valuta asing  
+
+2921. 両替（りょうがえ） tukar uang  
+2922. 為替レート（かわせレート） kurs  
+2923. 海外送金（かいがいそうきん） transfer internasional  
+2924. 国際電話（こくさいでんわ） telepon internasional  
+2925. 国際郵便（こくさいゆうびん） pos internasional  
+2926. 国際配送（こくさいはいそう） pengiriman internasional  
+2927. 国際線（こくさいせん） penerbangan internasional  
+2928. 国内線（こくないせん） penerbangan domestik  
+2929. 出入国カード（しゅつにゅうこくカード） kartu imigrasi  
+2930. 滞在許可（たいざいきょか） izin tinggal  
+
+2931. 就労許可（しゅうろうきょか） izin kerja  
+2932. 留学許可（りゅうがくきょか） izin studi  
+2933. 永住権（えいじゅうけん） permanent residency  
+2934. 市民権（しみんけん） kewarganegaraan  
+2935. 国際協力（こくさいきょうりょく） kerja sama internasional  
+2936. 国際関係（こくさいかんけい） hubungan internasional  
+2937. 国際問題（こくさいもんだい） isu global  
+2938. 国際機関（こくさいきかん） organisasi internasional  
+2939. 多国籍（たこくせき） multinasional  
+2940. 多文化（たぶんか） multikultural  
+
+2941. 外交（がいこう） diplomasi  
+2942. 外交官（がいこうかん） diplomat  
+2943. 大使館（たいしかん） kedutaan  
+2944. 領事館（りょうじかん） konsulat  
+2945. 大使（たいし） duta besar  
+2946. 領事（りょうじ） konsul  
+2947. 国連（こくれん） PBB  
+2948. 条約（じょうやく） perjanjian  
+2949. 協定（きょうてい） kesepakatan  
+2950. 会談（かいだん） pertemuan diplomatik  
+
+2951. 平和（へいわ） perdamaian  
+2952. 紛争（ふんそう） konflik  
+2953. 戦争（せんそう） perang  
+2954. 侵略（しんりゃく） invasi  
+2955. 防衛（ぼうえい） pertahanan  
+2956. 軍隊（ぐんたい） militer  
+2957. 兵士（へいし） prajurit  
+2958. 武器（ぶき） senjata  
+2959. 軍事力（ぐんじりょく） kekuatan militer  
+2960. 停戦（ていせん） gencatan senjata  
+
+2961. 支援物資（しえんぶっし） bantuan kemanusiaan  
+2962. 救援活動（きゅうえんかつどう） operasi bantuan  
+2963. 国際支援（こくさいしえん） bantuan internasional  
+2964. ボランティア volunteer  
+2965. NGO 非政府組織  
+2966. NPO 非営利団体  
+2967. 人権（じんけん） hak asasi manusia  
+2968. 自由権（じゆうけん） hak kebebasan  
+2969. 平等権（びょうどうけん） hak kesetaraan  
+2970. 社会権（しゃかいけん） hak sosial  
+
+2971. 環境問題（かんきょうもんだい） masalah lingkungan  
+2972. 地球温暖化（ちきゅうおんだんか） pemanasan global  
+2973. 気候危機（きこうきき） krisis iklim  
+2974. 資源不足（しげんぶそく） kekurangan sumber daya  
+2975. 食料問題（しょくりょうもんだい） masalah pangan  
+2976. 貧困（ひんこん） kemiskinan  
+2977. 格差（かくさ） kesenjangan  
+2978. 難民（なんみん） pengungsi  
+2979. 移民（いみん） imigran  
+2980. 国際移動（こくさいいどう） mobilitas global  
+
+2981. 世界情勢（せかいじょうせい） situasi dunia  
+2982. 国際ニュース（こくさいニュース） berita internasional  
+2983. 海外メディア（かいがいメディア） media luar negeri  
+2984. 国際報道（こくさいほうどう） liputan internasional  
+2985. 情報交換（じょうほうこうかん） pertukaran informasi  
+2986. 国際会議（こくさいかいぎ） konferensi internasional  
+2987. 国際フォーラム（こくさいフォーラム） forum internasional  
+2988. 国際イベント（こくさいイベント） acara internasional  
+2989. 世界大会（せかいたいかい） kompetisi dunia  
+2990. 世界記録（せかいきろく） rekor dunia  
+
+2991. 世界文化（せかいぶんか） budaya dunia  
+2992. 世界遺産（せかいいさん） warisan dunia  
+2993. 世界旅行（せかいりょこう） keliling dunia  
+2994. 世界地図（せかいちず） peta dunia  
+2995. 地球儀（ちきゅうぎ） globe  
+2996. 地球市民（ちきゅうしみん） warga dunia  
+2997. 国際感覚（こくさいかんかく） wawasan global  
+2998. グローバル化 globalisasi  
+2999. グローバル社会（グローバルしゃかい） masyarakat global  
+3000. グローバル人材（グローバルじんざい） SDM global  
+
+3101. 教材（きょうざい） bahan ajar  
+3102. 参考書（さんこうしょ） buku referensi  
+3103. 問題集（もんだいしゅう） kumpulan soal  
+3104. 解答（かいとう） jawaban  
+3105. 解説（かいせつ） penjelasan  
+3106. 模試（もし） ujian simulasi  
+3107. 本番（ほんばん） ujian sebenarnya  
+3108. 試験範囲（しけんはんい） cakupan ujian  
+3109. 出題傾向（しゅつだいけいこう） pola soal  
+3110. 難易度（なんいど） tingkat kesulitan  
+
+3111. 初級（しょきゅう） level dasar  
+3112. 中級（ちゅうきゅう） level menengah  
+3113. 上級（じょうきゅう） level lanjutan  
+3114. 応用（おうよう） aplikasi  
+3115. 基礎（きそ） dasar  
+3116. 応用問題（おうようもんだい） soal aplikasi  
+3117. 発展問題（はってんもんだい） soal tingkat lanjut  
+3118. 練習問題（れんしゅうもんだい） soal latihan  
+3119. 復習問題（ふくしゅうもんだい） soal review  
+3120. 実力テスト（じつりょくテスト） tes kemampuan  
+
+3121. 学習計画（がくしゅうけいかく） rencana belajar  
+3122. 学習習慣（がくしゅうしゅうかん） kebiasaan belajar  
+3123. 学習意欲（がくしゅういよく） motivasi belajar  
+3124. 学習効率（がくしゅうこうりつ） efisiensi belajar  
+3125. 集中力（しゅうちゅうりょく） fokus  
+3126. 記憶力（きおくりょく） daya ingat  
+3127. 理解度（りかいど） tingkat pemahaman  
+3128. 定着（ていちゃく） penguasaan materi  
+3129. 暗記カード（あんきカード） flashcard  
+3130. ノート術（ノートじゅつ） teknik mencatat  
+
+3131. 読書法（どくしょほう） metode membaca  
+3132. 速読（そくどく） membaca cepat  
+3133. 精読（せいどく） membaca mendalam  
+3134. 多読（たどく） membaca banyak  
+3135. 音読（おんどく） membaca keras  
+3136. 黙読（もくどく） membaca dalam hati  
+3137. 書き取り（かきとり） dictation  
+3138. 聞き取り（ききとり） listening comprehension  
+3139. 発話（はつわ） speaking  
+3140. 表現練習（ひょうげんれんしゅう） latihan ekspresi  
+
+3141. 語彙（ごい） kosakata  
+3142. 文型（ぶんけい） pola kalimat  
+3143. 文構造（ぶんこうぞう） struktur kalimat  
+3144. 文脈（ぶんみゃく） konteks  
+3145. 例文（れいぶん） contoh kalimat  
+3146. 語源（ごげん） asal kata  
+3147. 同義語（どうぎご） sinonim  
+3148. 反義語（はんぎご） antonim  
+3149. 類義語（るいぎご） kata mirip  
+3150. 多義語（たぎご） kata dengan banyak arti  
+
+3151. 語順（ごじゅん） urutan kata  
+3152. 品詞（ひんし） kelas kata  
+3153. 名詞（めいし） kata benda  
+3154. 動詞（どうし） kata kerja  
+3155. 形容詞（けいようし） kata sifat  
+3156. 副詞（ふくし） kata keterangan  
+3157. 助詞（じょし） partikel  
+3158. 助動詞（じょどうし） auxiliary verb  
+3159. 接続詞（せつぞくし） kata sambung  
+3160. 感動詞（かんどうし） interjeksi  
+
+3161. 文法事項（ぶんぽうじこう） poin tata bahasa  
+3162. 活用（かつよう） konjugasi  
+3163. 敬語（けいご） bahasa hormat  
+3164. 尊敬語（そんけいご） honorifik  
+3165. 謙譲語（けんじょうご） bahasa merendah  
+3166. 丁寧語（ていねいご） bahasa sopan  
+3167. 常体（じょうたい） bentuk biasa  
+3168. 文語（ぶんご） bahasa klasik  
+3169. 口語（こうご） bahasa sehari‑hari  
+3170. 方言（ほうげん） dialek  
+
+3171. 読解（どっかい） reading comprehension  
+3172. 聴解（ちょうかい） listening comprehension  
+3173. 会話力（かいわりょく） kemampuan percakapan  
+3174. 表現力（ひょうげんりょく） kemampuan ekspresi  
+3175. 記述式（きじゅつしき） jawaban esai  
+3176. 選択式（せんたくしき） pilihan ganda  
+3177. 空所補充（くうしょほじゅう） isi bagian kosong  
+3178. 並び替え（ならびかえ） susun ulang  
+3179. 要約問題（ようやくもんだい） soal ringkasan  
+3180. 記述問題（きじゅつもんだい） soal uraian  
+
+3181. 語彙テスト（ごいてすと） tes kosakata  
+3182. 文法テスト（ぶんぽうテスト） tes grammar  
+3183. 模擬試験（もぎしけん） ujian simulasi  
+3184. 本試験（ほんしけん） ujian resmi  
+3185. 合否（ごうひ） hasil lulus/tidak  
+3186. 採点（さいてん） penilaian  
+3187. 採点基準（さいてんきじゅん） standar penilaian  
+3188. 採点者（さいてんしゃ） penilai  
+3189. 採点ミス（さいてんミス） kesalahan penilaian  
+3190. 再採点（さいさいてん） penilaian ulang  
+
+3191. 学習アプリ（がくしゅうアプリ） aplikasi belajar  
+3192. オンライン授業 kelas online  
+3193. eラーニング e‑learning  
+3194. デジタル教材 bahan ajar digital  
+3195. 学習管理（がくしゅうかんり） manajemen belajar  
+3196. 進捗管理（しんちょくかんり） tracking progres  
+3197. 目標設定（もくひょうせってい） penetapan target  
+3198. 習慣化（しゅうかんか） pembiasaan  
+3199. 自己管理（じこかんり） self‑management  
+3200. 自己成長（じこせいちょう） pengembangan diri  
+
+3201. 自己分析（じこぶんせき） analisis diri  
+3202. 自己理解（じこりかい） pemahaman diri  
+3203. 自己認識（じこにんしき） kesadaran diri  
+3204. 自己評価（じこひょうか） evaluasi diri  
+3205. 自己肯定感（じここうていかん） self‑esteem  
+3206. 自己効力感（じここうりょくかん） self‑efficacy  
+3207. 自己管理（じこかんり） manajemen diri  
+3208. 自己成長（じこせいちょう） pengembangan diri  
+3209. 自己改善（じこかいぜん） perbaikan diri  
+3210. 自己表現（じこひょうげん） ekspresi diri  
+
+3211. 価値観（かちかん） nilai hidup  
+3212. 信念（しんねん） keyakinan  
+3213. 思想（しそう） pemikiran  
+3214. 人生観（じんせいかん） pandangan hidup  
+3215. 世界観（せかいかん） worldview  
+3216. 使命（しめい） misi hidup  
+3217. 目標設定（もくひょうせってい） penetapan tujuan  
+3218. 長期目標（ちょうきもくひょう） tujuan jangka panjang  
+3219. 短期目標（たんきもくひょう） tujuan jangka pendek  
+3220. 行動計画（こうどうけいかく） action plan  
+
+3221. 習慣（しゅうかん） kebiasaan  
+3222. 習慣化（しゅうかんか） pembiasaan  
+3223. ルーティン rutinitas  
+3224. 継続力（けいぞくりょく） kemampuan konsisten  
+3225. 忍耐力（にんたいりょく） ketahanan mental  
+3226. 意志力（いしりょく） willpower  
+3227. 集中力（しゅうちゅうりょく） fokus  
+3228. 判断力（はんだんりょく） kemampuan menilai  
+3229. 決断力（けつだんりょく） kemampuan mengambil keputusan  
+3230. 行動力（こうどうりょく） kemampuan bertindak  
+
+3231. 創造力（そうぞうりょく） kreativitas  
+3232. 発想力（はっそうりょく） kemampuan menghasilkan ide  
+3233. 企画力（きかくりょく） kemampuan merancang  
+3234. 問題解決力（もんだいかいけつりょく） problem‑solving  
+3235. 分析力（ぶんせきりょく） kemampuan analisis  
+3236. 応用力（おうようりょく） kemampuan menerapkan  
+3237. 柔軟性（じゅうなんせい） fleksibilitas  
+3238. 適応力（てきおうりょく） kemampuan beradaptasi  
+3239. 発信力（はっしんりょく） kemampuan menyampaikan  
+3240. 受信力（じゅしんりょく） kemampuan menerima informasi  
+
+3241. コミュ力（コミュりょく） kemampuan komunikasi  
+3242. 対人能力（たいじんのうりょく） interpersonal skill  
+3243. 協調性（きょうちょうせい） kemampuan bekerja sama  
+3244. 主体性（しゅたいせい） kemandirian  
+3245. リーダーシップ leadership  
+3246. マネジメント manajemen  
+3247. プレゼン力（プレゼンりょく） kemampuan presentasi  
+3248. 交渉力（こうしょうりょく） kemampuan negosiasi  
+3249. 説得力（せっとくりょく） kemampuan persuasi  
+3250. 説明力（せつめいりょく） kemampuan menjelaskan  
+
+3251. 感情（かんじょう） emosi  
+3252. 感情管理（かんじょうかんり） manajemen emosi  
+3253. 感情調整（かんじょうちょうせい） regulasi emosi  
+3254. 情緒（じょうちょ） perasaan  
+3255. 気分（きぶん） mood  
+3256. 気持ち（きもち） perasaan  
+3257. 心理状態（しんりじょうたい） kondisi psikologis  
+3258. 精神状態（せいしんじょうたい） kondisi mental  
+3259. ストレス stress  
+3260. ストレス耐性（ストレスたいせい） ketahanan stres  
+
+3261. 不安（ふあん） kecemasan  
+3262. 緊張（きんちょう） ketegangan  
+3263. 動揺（どうよう） kegelisahan  
+3264. 焦り（あせり） rasa terburu‑buru  
+3265. 落ち込み（おちこみ） down / sedih  
+3266. 安心（あんしん） lega  
+3267. 安定（あんてい） stabil  
+3268. 喜び（よろこび） kegembiraan  
+3269. 満足（まんぞく） kepuasan  
+3270. 達成感（たっせいかん） rasa pencapaian  
+
+3271. モチベーション motivasi  
+3272. やる気（やるき） semangat  
+3273. 意欲（いよく） keinginan kuat  
+3274. 向上心（こうじょうしん） keinginan berkembang  
+3275. 探求心（たんきゅうしん） rasa ingin tahu  
+3276. 好奇心（こうきしん） curiosity  
+3277. 向学心（こうがくしん） semangat belajar  
+3278. 向上意識（こうじょういしき） kesadaran untuk berkembang  
+3279. 自発性（じはつせい） inisiatif  
+3280. 積極性（せっきょくせい） proaktivitas  
+
+3281. 反省（はんせい） introspeksi  
+3282. 内省（ないせい） refleksi diri  
+3283. 振り返り（ふりかえり） evaluasi diri  
+3284. 見直し（みなおし） peninjauan ulang  
+3285. 改善点（かいぜんてん） poin perbaikan  
+3286. 課題点（かだいてん） titik masalah  
+3287. 強み（つよみ） kekuatan  
+3288. 弱み（よわみ） kelemahan  
+3289. 長所（ちょうしょ） kelebihan  
+3290. 短所（たんしょ） kekurangan  
+
+3291. 性格（せいかく） kepribadian  
+3292. 気質（きしつ） temperamen  
+3293. 個性（こせい） karakter unik  
+3294. 特徴（とくちょう） ciri khas  
+3295. 傾向（けいこう） kecenderungan  
+3296. 習性（しゅうせい） sifat kebiasaan  
+3297. 行動パターン（こうどうパターン） pola perilaku  
+3298. 思考パターン（しこうパターン） pola berpikir  
+3299. 感情パターン（かんじょうパターン） pola emosi  
+3300. 判断基準（はんだんきじゅん） standar penilaian  
+
+3401. 継続性（けいぞくせい） keberlanjutan  
+3402. 持続性（じぞくせい） daya tahan / sustainability  
+3403. 安定性（あんていせい） stabilitas  
+3404. 信頼性（しんらいせい） reliability  
+3405. 有効性（ゆうこうせい） efektivitas  
+3406. 効率性（こうりつせい） efisiensi  
+3407. 生産性（せいさんせい） produktivitas  
+3408. 柔軟性（じゅうなんせい） fleksibilitas  
+3409. 競争力（きょうそうりょく） daya saing  
+3410. 判断力（はんだんりょく） kemampuan menilai  
+
+3411. 実行力（じっこうりょく） kemampuan mengeksekusi  
+3412. 行動力（こうどうりょく） kemampuan bertindak  
+3413. 発信力（はっしんりょく） kemampuan menyampaikan  
+3414. 受信力（じゅしんりょく） kemampuan menerima  
+3415. 適応力（てきおうりょく） kemampuan beradaptasi  
+3416. 創造性（そうぞうせい） kreativitas  
+3417. 独創性（どくそうせい） orisinalitas  
+3418. 革新性（かくしんせい） inovasi  
+3419. 発展性（はってんせい） potensi berkembang  
+3420. 将来性（しょうらいせい） prospek masa depan  
+
+3421. 可能性（かのうせい） kemungkinan  
+3422. 危険性（きけんせい） potensi bahaya  
+3423. 必要性（ひつようせい） kebutuhan  
+3424. 重要性（じゅうようせい） tingkat kepentingan  
+3425. 緊急性（きんきゅうせい） urgensi  
+3426. 優先度（ゆうせんど） tingkat prioritas  
+3427. 信憑性（しんぴょうせい） kredibilitas  
+3428. 客観性（きゃっかんせい） objektivitas  
+3429. 主観性（しゅかんせい） subjektivitas  
+3430. 公平性（こうへいせい） keadilan  
+
+3431. 公正（こうせい） fairness  
+3432. 中立（ちゅうりつ） netralitas  
+3433. 偏見（へんけん） bias  
+3434. 先入観（せんにゅうかん） prasangka  
+3435. 固定観念（こていかんねん） stereotip  
+3436. 思い込み（おもいこみ） asumsi  
+3437. 誤解（ごかい） salah paham  
+3438. 誤認（ごにん） salah mengenali  
+3439. 誤判断（ごはんだん） salah menilai  
+3440. 誤算（ごさん） salah perhitungan  
+
+3441. 誤差（ごさ） error  
+3442. ミス mistake  
+3443. 失敗（しっぱい） kegagalan  
+3444. 欠陥（けっかん） cacat / kelemahan  
+3445. 欠点（けってん） kekurangan  
+3446. 弱点（じゃくてん） titik lemah  
+3447. 問題点（もんだいてん） titik masalah  
+3448. 課題（かだい） isu / tantangan  
+3449. 障害（しょうがい） hambatan  
+3450. 支障（ししょう） gangguan  
+
+3451. 解決（かいけつ） penyelesaian  
+3452. 解消（かいしょう） menghilangkan masalah  
+3453. 改善（かいぜん） perbaikan  
+3454. 改良（かいりょう） peningkatan  
+3455. 改革（かいかく） reformasi  
+3456. 変革（へんかく） transformasi  
+3457. 革新（かくしん） inovasi  
+3458. 刷新（さっしん） pembaruan  
+3459. 再構築（さいこうちく） rekonstruksi  
+3460. 再設計（さいせっけい） redesign  
+
+3461. 計画（けいかく） rencana  
+3462. 企画（きかく） perencanaan proyek  
+3463. 戦略（せんりゃく） strategi  
+3464. 戦術（せんじゅつ） taktik  
+3465. 方針（ほうしん） kebijakan  
+3466. 指針（ししん） pedoman  
+3467. 目標（もくひょう） target  
+3468. 目的（もくてき） tujuan  
+3469. 意図（いと） maksud  
+3470. 方策（ほうさく） langkah kebijakan  
+
+3471. 実行（じっこう） eksekusi  
+3472. 実施（じっし） pelaksanaan  
+3473. 遂行（すいこう） menjalankan tugas  
+3474. 達成（たっせい） pencapaian  
+3475. 完遂（かんすい） penyelesaian penuh  
+3476. 完了（かんりょう） selesai  
+3477. 中断（ちゅうだん） terhenti  
+3478. 延期（えんき） penundaan  
+3479. 取り消し（とりけし） pembatalan  
+3480. 再開（さいかい） melanjutkan kembali  
+
+3481. 管理（かんり） manajemen  
+3482. 統括（とうかつ） pengelolaan menyeluruh  
+3483. 統制（とうせい） pengendalian  
+3484. 監督（かんとく） supervisi  
+3485. 監視（かんし） pemantauan  
+3486. 指導（しどう） bimbingan  
+3487. 支援（しえん） dukungan  
+3488. 補助（ほじょ） bantuan tambahan  
+3489. 協力（きょうりょく） kerja sama  
+3490. 連携（れんけい） koordinasi  
+
+3491. 共同（きょうどう） kolaborasi  
+3492. 分担（ぶんたん） pembagian tugas  
+3493. 役割（やくわり） peran  
+3494. 任務（にんむ） tugas  
+3495. 義務（ぎむ） kewajiban  
+3496. 責任（せきにん） tanggung jawab  
+3497. 責任感（せきにんかん） rasa tanggung jawab  
+3498. 担当（たんとう） menangani  
+3499. 担当者（たんとうしゃ） orang yang bertugas  
+3500. 責任者（せきにんしゃ） penanggung jawab  
+
+3501. 指導力（しどうりょく） kemampuan membimbing  
+3502. 統率力（とうそつりょく） kemampuan memimpin  
+3503. 管理能力（かんりのうりょく） kemampuan manajemen  
+3504. 組織力（そしきりょく） kemampuan organisasi  
+3505. 調整力（ちょうせいりょく） kemampuan mengatur  
+3506. 協調力（きょうちょうりょく） kemampuan bekerja sama  
+3507. 連携力（れんけいりょく） kemampuan koordinasi  
+3508. 交渉力（こうしょうりょく） kemampuan negosiasi  
+3509. 説得力（せっとくりょく） kemampuan persuasi  
+3510. 表現力（ひょうげんりょく） kemampuan ekspresi  
+
+3511. 発言力（はつげんりょく） kekuatan berbicara  
+3512. 影響力（えいきょうりょく） pengaruh  
+3513. 主体性（しゅたいせい） kemandirian  
+3514. 自主性（じしゅせい） inisiatif  
+3515. 積極性（せっきょくせい） proaktivitas  
+3516. 柔軟性（じゅうなんせい） fleksibilitas  
+3517. 創造性（そうぞうせい） kreativitas  
+3518. 独創性（どくそうせい） orisinalitas  
+3519. 革新性（かくしんせい） inovasi  
+3520. 実行性（じっこうせい） kemampuan mengeksekusi  
+
+3521. 実現性（じつげんせい） kelayakan  
+3522. 信頼性（しんらいせい） keandalan  
+3523. 安定性（あんていせい） stabilitas  
+3524. 継続性（けいぞくせい） keberlanjutan  
+3525. 持続性（じぞくせい） daya tahan  
+3526. 効率性（こうりつせい） efisiensi  
+3527. 生産性（せいさんせい） produktivitas  
+3528. 迅速性（じんそくせい） kecepatan respons  
+3529. 正確性（せいかくせい） akurasi  
+3530. 公平性（こうへいせい） fairness  
+
+3531. 公正性（こうせいせい） keadilan  
+3532. 客観性（きゃっかんせい） objektivitas  
+3533. 主観性（しゅかんせい） subjektivitas  
+3534. 論理性（ろんりせい） logika  
+3535. 合理性（ごうりせい） rasionalitas  
+3536. 明確性（めいかくせい） kejelasan  
+3537. 一貫性（いっかんせい） konsistensi  
+3538. 柔和（にゅうわ） kelembutan  
+3539. 温厚（おんこう） sifat tenang  
+3540. 真面目（まじめ） serius  
+
+3541. 誠実（せいじつ） jujur  
+3542. 正直（しょうじき） kejujuran  
+3543. 勤勉（きんべん） rajin  
+3544. 努力家（どりょくか） pekerja keras  
+3545. 向上心（こうじょうしん） keinginan berkembang  
+3546. 忍耐強い（にんたいづよい） tahan banting  
+3547. 粘り強い（ねばりづよい） gigih  
+3548. 責任感が強い（せきにんかんがつよい） rasa tanggung jawab tinggi  
+3549. 協調的（きょうちょうてき） kooperatif  
+3550. 社交的（しゃこうてき） mudah bergaul  
+
+3551. 内向的（ないこうてき） introvert  
+3552. 外向的（がいこうてき） ekstrovert  
+3553. 穏やか（おだやか） tenang  
+3554. 冷静（れいせい） kalem  
+3555. 情熱的（じょうねつてき） penuh semangat  
+3556. 活発（かっぱつ） energik  
+3557. 積極的（せっきょくてき） aktif  
+3558. 消極的（しょうきょくてき） pasif  
+3559. 気まぐれ（きまぐれ） moody  
+3560. 頑固（がんこ） keras kepala  
+
+3561. 素直（すなお） mudah menerima  
+3562. 謙虚（けんきょ） rendah hati  
+3563. 高慢（こうまん） sombong  
+3564. 無邪気（むじゃき） polos  
+3565. 冷淡（れいたん） dingin  
+3566. 親切（しんせつ） baik hati  
+3567. 思いやり（おもいやり） empati  
+3568. 気配り（きくばり） perhatian  
+3569. 面倒見がいい（めんどうみがいい） suka membantu  
+3570. 責めやすい（せめやすい） mudah menyalahkan  
+
+3571. 打たれ強い（うたれづよい） tahan kritik  
+3572. 傷つきやすい（きずつきやすい） sensitif  
+3573. 気が短い（きがみじかい） mudah marah  
+3574. 気が長い（きがながい） sabar  
+3575. 気が利く（きがきく） peka  
+3576. 気が弱い（きがよわい） penakut  
+3577. 気が強い（きがつよい） tegas  
+3578. 気まま（きまま） bebas  
+3579. 大胆（だいたん） berani  
+3580. 臆病（おくびょう） pengecut  
+
+3581. 慎重（しんちょう） hati‑hati  
+3582. せっかち terburu‑buru  
+3583. のんびり santai  
+3584. だらしない berantakan  
+3585. 几帳面（きちょうめん） rapi  
+3586. ルーズ ceroboh  
+3587. 真剣（しんけん） sungguh‑sungguh  
+3588. 軽率（けいそつ） gegabah  
+3589. 冷酷（れいこく） kejam  
+3590. 温情（おんじょう） penuh belas kasih  
+
+3591. 寛容（かんよう） toleran  
+3592. 狭量（きょうりょう） sempit hati  
+3593. 誠意（せいい） ketulusan  
+3594. 不誠実（ふせいじつ） tidak tulus  
+3595. 公平（こうへい） adil  
+3596. 不公平（ふこうへい） tidak adil  
+3597. 正義感（せいぎかん） rasa keadilan  
+3598. 不正（ふせい） ketidakadilan  
+3599. 善意（ぜんい） niat baik  
+3600. 悪意（あくい） niat buruk  
+
+Gas terus, Nam — kita lanjut ke Batch 37 (kotoba 3601–3700).  
+Format tetap:
+
+Kanji（Furigana） arti  
+atau  
+Furigana arti jika tidak ada kanji.
+
+---
+
+🔥 Batch 37 — Kotoba 3601–3700
+
+3601. 善良（ぜんりょう） baik hati  
+3602. 温和（おんわ） lembut  
+3603. 寛大（かんだい） murah hati  
+3604. 慈悲深い（じひぶかい） penuh belas kasih  
+3605. 思慮深い（しりょぶかい） bijaksana  
+3606. 用心深い（ようじんぶかい） berhati‑hati  
+3607. 注意深い（ちゅういぶかい） penuh perhatian  
+3608. 慎み深い（つつしみぶかい） penuh kehati‑hatian  
+3609. 落ち着き（おちつき） ketenangan  
+3610. 冷静沈着（れいせいちんちゃく） sangat tenang  
+
+3611. 豪快（ごうかい） berani dan ceria  
+3612. 活気（かっき） penuh energi  
+3613. 元気いっぱい（げんきいっぱい） sangat bersemangat  
+3614. 行動的（こうどうてき） aktif bergerak  
+3615. 積極果敢（せっきょくかかん） agresif positif  
+3616. 決断が早い（けつだんがはやい） cepat mengambil keputusan  
+3617. 判断が的確（はんだんがてきかく） penilaian tepat  
+3618. 頭の回転が速い（あたまのかいてんがはやい） cepat berpikir  
+3619. 柔軟な発想（じゅうなんなはっそう） ide fleksibel  
+3620. 独自の視点（どくじのしてん） sudut pandang unik  
+
+3621. 冷静な判断（れいせいなはんだん） keputusan tenang  
+3622. 客観的視点（きゃっかんてきしてん） perspektif objektif  
+3623. 主観的視点（しゅかんてきしてん） perspektif subjektif  
+3624. 多角的視点（たかくてきしてん） perspektif multi‑sudut  
+3625. 長期的視点（ちょうきてきしてん） pandangan jangka panjang  
+3626. 短期的視点（たんきてきしてん） pandangan jangka pendek  
+3627. 広い視野（ひろいしや） wawasan luas  
+3628. 狭い視野（せまいしや） wawasan sempit  
+3629. 視点の転換（してんのてんかん） perubahan sudut pandang  
+3630. 発想の転換（はっそうのてんかん） perubahan cara berpikir  
+
+3631. 心構え（こころがまえ） kesiapan mental  
+3632. 覚悟（かくご） tekad  
+3633. 決意（けつい） keputusan kuat  
+3634. 意志（いし） kemauan  
+3635. 意図（いと） maksud  
+3636. 志（こころざし） aspirasi  
+3637. 志望（しぼう） keinginan kuat  
+3638. 志向（しこう） orientasi  
+3639. 志向性（しこうせい） kecenderungan orientasi  
+3640. 目的意識（もくてきいしき） kesadaran tujuan  
+
+3641. 自己意識（じこいしき） kesadaran diri  
+3642. 自己統制（じことうせい） kontrol diri  
+3643. 自己抑制（じこよくせい） menahan diri  
+3644. 自己管理能力（じこかんりのうりょく） kemampuan mengatur diri  
+3645. 自己調整（じこちょうせい） penyesuaian diri  
+3646. 自己改善（じこかいぜん） perbaikan diri  
+3647. 自己研鑽（じこけんさん） pengembangan diri mendalam  
+3648. 自己啓発（じこけいはつ） self‑development  
+3649. 自己成長（じこせいちょう） pertumbuhan diri  
+3650. 自己実現（じこじつげん） aktualisasi diri  
+
+3651. 感情の起伏（かんじょうのきふく） naik‑turun emosi  
+3652. 感情の波（かんじょうのなみ） fluktuasi emosi  
+3653. 感情のコントロール kontrol emosi  
+3654. 感情の爆発（かんじょうのばくはつ） ledakan emosi  
+3655. 感情の抑圧（かんじょうのよくあつ） penekanan emosi  
+3656. 感情の解放（かんじょうのかいほう） pelepasan emosi  
+3657. 感情移入（かんじょういにゅう） empati mendalam  
+3658. 感情表現（かんじょうひょうげん） ekspresi emosi  
+3659. 感情分析（かんじょうぶんせき） analisis emosi  
+3660. 感情理解（かんじょうりかい） pemahaman emosi  
+
+3661. ストレス源（ストレスげん） sumber stres  
+3662. ストレス反応（ストレスはんのう） respons stres  
+3663. ストレス対処（ストレスたいしょ） coping stres  
+3664. ストレス管理（ストレスかんり） manajemen stres  
+3665. ストレス軽減（ストレスけいげん） pengurangan stres  
+3666. ストレス耐性（ストレスたいせい） ketahanan stres  
+3667. 不安感（ふあんかん） rasa cemas  
+3668. 緊張感（きんちょうかん） rasa tegang  
+3669. 安堵感（あんどかん） rasa lega  
+3670. 満足感（まんぞくかん） rasa puas  
+
+3671. 達成感（たっせいかん） rasa pencapaian  
+3672. 充実感（じゅうじつかん） rasa terpenuhi  
+3673. 幸福感（こうふくかん） rasa bahagia  
+3674. 孤独感（こどくかん） rasa kesepian  
+3675. 喪失感（そうしつかん） rasa kehilangan  
+3676. 絶望感（ぜつぼうかん） rasa putus asa  
+3677. 安心感（あんしんかん） rasa aman  
+3678. 信頼感（しんらいかん） rasa percaya  
+3679. 親近感（しんきんかん） rasa kedekatan  
+3680. 違和感（いわかん） rasa tidak cocok  
+
+3681. モチベーション維持（モチベーションいじ） menjaga motivasi  
+3682. モチベーション向上（モチベーションこうじょう） meningkatkan motivasi  
+3683. やる気スイッチ tombol semangat  
+3684. やる気低下（やるきていか） turunnya semangat  
+3685. 意欲向上（いよくこうじょう） peningkatan motivasi  
+3686. 意欲低下（いよくていか） penurunan motivasi  
+3687. 向上意識（こうじょういしき） kesadaran berkembang  
+3688. 成長意欲（せいちょういよく） keinginan berkembang  
+3689. 自発的（じはつてき） inisiatif  
+3690. 主体的（しゅたいてき） mandiri  
+
+3691. 反省点（はんせいてん） poin refleksi  
+3692. 改善点（かいぜんてん） poin perbaikan  
+3693. 課題点（かだいてん） titik masalah  
+3694. 長所分析（ちょうしょぶんせき） analisis kelebihan  
+3695. 短所分析（たんしょぶんせき） analisis kekurangan  
+3696. 自己診断（じこしんだん） diagnosis diri  
+3697. 自己チェック self‑check  
+3698. 自己評価表（じこひょうかひょう） lembar evaluasi diri  
+3699. 自己管理表（じこかんりひょう） lembar manajemen diri  
+3700. 自己成長記録（じこせいちょうきろく） catatan perkembangan diri  
+
+3701. 自己管理能力（じこかんりのうりょく） kemampuan mengatur diri  
+3702. 自己調整力（じこちょうせいりょく） kemampuan menyesuaikan diri  
+3703. 自己統制力（じことうせいりょく） kemampuan mengendalikan diri  
+3704. 自己抑制力（じこよくせいりょく） kemampuan menahan diri  
+3705. 自己修正（じこしゅうせい） koreksi diri  
+3706. 自己改善（じこかいぜん） perbaikan diri  
+3707. 自己改革（じこかいかく） reformasi diri  
+3708. 自己刷新（じこさっしん） pembaruan diri  
+3709. 自己革新（じこかくしん） inovasi diri  
+3710. 自己成長力（じこせいちょうりょく） kemampuan berkembang  
+
+3711. 自己実現力（じこじつげんりょく） kemampuan aktualisasi diri  
+3712. 自己表現力（じこひょうげんりょく） kemampuan mengekspresikan diri  
+3713. 自己発信力（じこはっしんりょく） kemampuan menyampaikan diri  
+3714. 自己理解力（じこりかいりょく） kemampuan memahami diri  
+3715. 自己分析力（じこぶんせきりょく） kemampuan menganalisis diri  
+3716. 自己認識力（じこにんしきりょく） kemampuan menyadari diri  
+3717. 自己洞察（じこどうさつ） insight diri  
+3718. 自己探求（じこたんきゅう） eksplorasi diri  
+3719. 自己発見（じこはっけん） menemukan diri  
+3720. 自己確立（じこかくりつ） pembentukan jati diri  
+
+3721. 自己肯定（じここうてい） penerimaan diri  
+3722. 自己否定（じこひてい） penolakan diri  
+3723. 自己受容（じこじゅよう） self‑acceptance  
+3724. 自己尊重（じこそんちょう） menghargai diri  
+3725. 自己信頼（じこしんらい） percaya diri  
+3726. 自己愛（じこあい） self‑love  
+3727. 自己嫌悪（じこけんお） benci diri  
+3728. 自己矛盾（じこむじゅん） kontradiksi diri  
+3729. 自己葛藤（じこかっとう） konflik batin  
+3730. 自己超越（じこちょうえつ） melampaui diri  
+
+3731. 心の余裕（こころのよゆう） ruang batin  
+3732. 心の安定（こころのあんてい） kestabilan hati  
+3733. 心の平和（こころのへいわ） kedamaian batin  
+3734. 心の整理（こころのせいり） merapikan pikiran  
+3735. 心の切り替え（こころのきりかえ） switch mental  
+3736. 心の準備（こころのじゅんび） persiapan mental  
+3737. 心の支え（こころのささえ） penopang hati  
+3738. 心の強さ（こころのつよさ） kekuatan mental  
+3739. 心の弱さ（こころのよわさ） kelemahan mental  
+3740. 心の傷（こころのきず） luka batin  
+
+3741. 心の回復（こころのかいふく） pemulihan mental  
+3742. 心の成長（こころのせいちょう） pertumbuhan mental  
+3743. 心の変化（こころのへんか） perubahan batin  
+3744. 心の動き（こころのうごき） dinamika batin  
+3745. 心の揺れ（こころのゆれ） fluktuasi batin  
+3746. 心の迷い（こころのまよい） keraguan batin  
+3747. 心の葛藤（こころのかっとう） konflik batin  
+3748. 心の解放（こころのかいほう） pembebasan batin  
+3749. 心の安らぎ（こころのやすらぎ） ketenangan batin  
+3750. 心の豊かさ（こころのゆたかさ） kekayaan batin  
+
+3751. 精神力（せいしんりょく） kekuatan mental  
+3752. 精神安定（せいしんあんてい） kestabilan mental  
+3753. 精神集中（せいしんしゅうちゅう） fokus mental  
+3754. 精神疲労（せいしんひろう） kelelahan mental  
+3755. 精神的負担（せいしんてきふたん） beban mental  
+3756. 精神的成長（せいしんてきせいちょう） pertumbuhan mental  
+3757. 精神的強さ（せいしんてきつよさ） kekuatan mental  
+3758. 精神的弱さ（せいしんてきよわさ） kelemahan mental  
+3759. 精神的支え（せいしんてきささえ） penopang mental  
+3760. 精神的安らぎ（せいしんてきやすらぎ） ketenangan mental  
+
+3761. 思考力（しこうりょく） kemampuan berpikir  
+3762. 思考停止（しこうていし） berhenti berpikir  
+3763. 思考の柔軟性（しこうのじゅうなんせい） fleksibilitas berpikir  
+3764. 思考の硬直（しこうのこうちょく） kekakuan berpikir  
+3765. 思考の偏り（しこうのかたより） bias berpikir  
+3766. 思考の整理（しこうのせいり） merapikan pikiran  
+3767. 思考の切り替え（しこうのきりかえ） switch pola pikir  
+3768. 思考の深さ（しこうのふかさ） kedalaman berpikir  
+3769. 思考の浅さ（しこうのあささ） dangkal berpikir  
+3770. 思考の癖（しこうのくせ） kebiasaan berpikir  
+
+3771. 判断の基準（はんだんのきじゅん） standar penilaian  
+3772. 判断の根拠（はんだんのこんきょ） dasar penilaian  
+3773. 判断の誤り（はんだんのあやまり） kesalahan penilaian  
+3774. 判断の迷い（はんだんのまよい） keraguan dalam menilai  
+3775. 判断の速さ（はんだんのはやさ） kecepatan menilai  
+3776. 判断の正確さ（はんだんのせいかくさ） akurasi penilaian  
+3777. 判断の甘さ（はんだんのあまさ） penilaian yang longgar  
+3778. 判断の厳しさ（はんだんのきびしさ） penilaian yang ketat  
+3779. 判断の柔軟性（はんだんのじゅうなんせい） fleksibilitas penilaian  
+3780. 判断の客観性（はんだんのきゃっかんせい） objektivitas penilaian  
+
+3781. 意思決定（いしけってい） pengambilan keputusan  
+3782. 意思表示（いしひょうじ） menyatakan kehendak  
+3783. 意思疎通（いしそつう） komunikasi kehendak  
+3784. 意思の強さ（いしのつよさ） kekuatan kemauan  
+3785. 意思の弱さ（いしのよわさ） kelemahan kemauan  
+3786. 意思の不一致（いしのふいっち） ketidaksesuaian kehendak  
+3787. 意思の統一（いしのとういつ） penyatuan kehendak  
+3788. 意思の対立（いしのたいりつ） benturan kehendak  
+3789. 意思の変化（いしのへんか） perubahan kehendak  
+3790. 意思の継続（いしのけいぞく） konsistensi kehendak  
+
+3791. 価値観の違い（かちかんのちがい） perbedaan nilai  
+3792. 価値観の衝突（かちかんのしょうとつ） benturan nilai  
+3793. 価値観の共有（かちかんのきょうゆう） berbagi nilai  
+3794. 価値観の形成（かちかんのけいせい） pembentukan nilai  
+3795. 価値観の変化（かちかんのへんか） perubahan nilai  
+3796. 価値観の再構築（かちかんのさいこうちく） rekonstruksi nilai  
+3797. 価値観の優先順位（かちかんのゆうせんじゅんい） prioritas nilai  
+3798. 価値観の一致（かちかんのいっち） kesesuaian nilai  
+3799. 価値観の不一致（かちかんのふいっち） ketidaksesuaian nilai  
+3800. 価値観の多様性（かちかんのたようせい） keberagaman nilai  
+
+3801. 多様性（たようせい） keberagaman  
+3802. 多様化（たようか） diversifikasi  
+3803. 多文化共生（たぶんかきょうせい） hidup berdampingan multikultural  
+3804. 多様な価値観（たようなかちかん） nilai yang beragam  
+3805. 多様な背景（たようなはいけい） latar belakang beragam  
+3806. 多様な視点（たようなしてん） berbagai sudut pandang  
+3807. 多様な意見（たようないけん） berbagai pendapat  
+3808. 多様な選択肢（たようなせんたくし） banyak pilihan  
+3809. 多様な働き方（たようなはたらきかた） cara kerja beragam  
+3810. 多様な生き方（たようないきかた） gaya hidup beragam  
+
+3811. 包容力（ほうようりょく） kemampuan menerima perbedaan  
+3812. 受容力（じゅようりょく） kemampuan menerima  
+3813. 寛容さ（かんようさ） toleransi  
+3814. 柔軟な姿勢（じゅうなんなしせい） sikap fleksibel  
+3815. 開放的（かいほうてき） terbuka  
+3816. 閉鎖的（へいさてき） tertutup  
+3817. 排他的（はいたてき） eksklusif  
+3818. 偏見（へんけん） prasangka  
+3819. 差別（さべつ） diskriminasi  
+3820. 偏り（かたより） ketimpangan  
+
+3821. 公平（こうへい） adil  
+3822. 公正（こうせい） jujur / fair  
+3823. 平等（びょうどう） kesetaraan  
+3824. 対等（たいとう） setara  
+3825. 不平等（ふびょうどう） ketidaksetaraan  
+3826. 不公平（ふこうへい） tidak adil  
+3827. 不公正（ふこうせい） tidak fair  
+3828. 公正性（こうせいせい） keadilan  
+3829. 公平性（こうへいせい） fairness  
+3830. 平等性（びょうどうせい） kesetaraan  
+
+3831. 社会的弱者（しゃかいてきじゃくしゃ） kelompok rentan  
+3832. 社会的立場（しゃかいてきたちば） posisi sosial  
+3833. 社会的背景（しゃかいてきはいけい） latar sosial  
+3834. 社会的責任（しゃかいてきせきにん） tanggung jawab sosial  
+3835. 社会的影響（しゃかいてきえいきょう） dampak sosial  
+3836. 社会的課題（しゃかいてきかだい） isu sosial  
+3837. 社会問題（しゃかいもんだい） masalah sosial  
+3838. 社会貢献（しゃかいこうけん） kontribusi sosial  
+3839. 社会参加（しゃかいさんか） partisipasi sosial  
+3840. 社会的孤立（しゃかいてきこりつ） isolasi sosial  
+
+3841. 人間関係（にんげんかんけい） hubungan antar manusia  
+3842. 対人関係（たいじんかんけい） hubungan interpersonal  
+3843. 信頼関係（しんらいかんけい） hubungan saling percaya  
+3844. 協力関係（きょうりょくかんけい） hubungan kerja sama  
+3845. 友好関係（ゆうこうかんけい） hubungan persahabatan  
+3846. 家族関係（かぞくかんけい） hubungan keluarga  
+3847. 職場関係（しょくばかんけい） hubungan kerja  
+3848. 恋愛関係（れんあいかんけい） hubungan romantis  
+3849. 対立関係（たいりつかんけい） hubungan konflik  
+3850. 良好な関係（りょうこうなかんけい） hubungan baik  
+
+3851. コミュニケーション能力 komunikasi skill  
+3852. 傾聴力（けいちょうりょく） kemampuan mendengarkan  
+3853. 発信力（はっしんりょく） kemampuan menyampaikan  
+3854. 説明力（せつめいりょく） kemampuan menjelaskan  
+3855. 説得力（せっとくりょく） kemampuan membujuk  
+3856. 表現力（ひょうげんりょく） kemampuan ekspresi  
+3857. 対話力（たいわりょく） kemampuan berdialog  
+3858. 調整力（ちょうせいりょく） kemampuan menyesuaikan  
+3859. 協調性（きょうちょうせい） kemampuan bekerja sama  
+3860. 社交性（しゃこうせい） kemampuan bersosialisasi  
+
+3861. 人間性（にんげんせい） sifat kemanusiaan  
+3862. 人間味（にんげんみ） sisi manusiawi  
+3863. 人情（にんじょう） rasa kemanusiaan  
+3864. 思いやり（おもいやり） empati  
+3865. 気配り（きくばり） perhatian  
+3866. 配慮（はいりょ） pertimbangan  
+3867. 親切心（しんせつしん） kebaikan hati  
+3868. 優しさ（やさしさ） kelembutan  
+3869. 温かさ（あたたかさ） kehangatan  
+3870. 厳しさ（きびしさ） ketegasan  
+
+3871. 信頼（しんらい） kepercayaan  
+3872. 信用（しんよう） kepercayaan (formal)  
+3873. 尊重（そんちょう） menghargai  
+3874. 敬意（けいい） rasa hormat  
+3875. 感謝（かんしゃ） rasa terima kasih  
+3876. 謝罪（しゃざい） permintaan maaf  
+3877. 和解（わかい） rekonsiliasi  
+3878. 仲直り（なかなおり） berdamai  
+3879. 調和（ちょうわ） harmoni  
+3880. 協調（きょうちょう） kooperasi  
+
+3881. 対立（たいりつ） konflik  
+3882. 衝突（しょうとつ） benturan  
+3883. 争い（あらそい） pertikaian  
+3884. 口論（こうろん） adu mulut  
+3885. 言い争い（いいあらそい） pertengkaran  
+3886. 不一致（ふいっち） ketidaksepahaman  
+3887. 誤解（ごかい） salah paham  
+3888. すれ違い（すれちがい） miskomunikasi  
+3889. 緊張関係（きんちょうかんけい） hubungan tegang  
+3890. 断絶（だんぜつ） terputusnya hubungan  
+
+3891. 修復（しゅうふく） memperbaiki hubungan  
+3892. 再構築（さいこうちく） membangun kembali  
+3893. 関係改善（かんけいかいぜん） memperbaiki hubungan  
+3894. 信頼回復（しんらいかいふく） memulihkan kepercayaan  
+3895. 調整（ちょうせい） penyesuaian  
+3896. 仲介（ちゅうかい） mediasi  
+3897. 仲裁（ちゅうさい） arbitrase  
+3898. 和解案（わかいあん） proposal perdamaian  
+3899. 合意形成（ごういけいせい） pembentukan kesepakatan  
+3900. 意思疎通改善（いしそつうかいぜん） perbaikan komunikasi  
+
+3901. 意思疎通（いしそつう） komunikasi  
+3902. 意思疎通力（いしそつうりょく） kemampuan komunikasi  
+3903. 意思共有（いしきょうゆう） berbagi pemahaman  
+3904. 意思統一（いしとういつ） penyelarasan tujuan  
+3905. 意思不一致（いしふいっち） ketidaksepahaman  
+3906. 意思対立（いしたいりつ） benturan kehendak  
+3907. 意思確認（いしかくにん） konfirmasi maksud  
+3908. 意思表示（いしひょうじ） menyatakan maksud  
+3909. 意思決定（いしけってい） pengambilan keputusan  
+3910. 意思決定力（いしけっていりょく） kemampuan mengambil keputusan  
+
+3911. 認識（にんしき） persepsi  
+3912. 認識力（にんしきりょく） kemampuan mengenali  
+3913. 認識違い（にんしきちがい） salah persepsi  
+3914. 認識不足（にんしきぶそく） kurang pemahaman  
+3915. 認識共有（にんしききょうゆう） berbagi pemahaman  
+3916. 認識の差（にんしきのさ） perbedaan persepsi  
+3917. 認識のズレ（にんしきのズレ） ketidaksinkronan persepsi  
+3918. 認識の変化（にんしきのへんか） perubahan persepsi  
+3919. 認識の深化（にんしきのしんか） pendalaman pemahaman  
+3920. 認識の拡大（にんしきのかくだい） perluasan pemahaman  
+
+3921. 価値（かち） nilai  
+3922. 価値判断（かちはんだん） penilaian nilai  
+3923. 価値基準（かちきじゅん） standar nilai  
+3924. 価値観（かちかん） pandangan nilai  
+3925. 価値観の相違（かちかんのそうい） perbedaan nilai  
+3926. 価値観の共有（かちかんのきょうゆう） berbagi nilai  
+3927. 価値観の形成（かちかんのけいせい） pembentukan nilai  
+3928. 価値観の変容（かちかんのへんよう） transformasi nilai  
+3929. 価値観の衝突（かちかんのしょうとつ） benturan nilai  
+3930. 価値観の多様性（かちかんのたようせい） keberagaman nilai  
+
+3931. 信念（しんねん） keyakinan  
+3932. 信条（しんじょう） prinsip hidup  
+3933. 持論（じろん） pendapat pribadi  
+3934. 主張（しゅちょう） pernyataan pendapat  
+3935. 意見（いけん） opini  
+3936. 見解（けんかい） pandangan  
+3937. 見方（みかた） cara melihat  
+3938. 視点（してん） sudut pandang  
+3939. 視野（しや） wawasan  
+3940. 視野拡大（しやかくだい） memperluas wawasan  
+
+3941. 思考（しこう） pemikiran  
+3942. 思考力（しこうりょく） kemampuan berpikir  
+3943. 思考停止（しこうていし） berhenti berpikir  
+3944. 思考の偏り（しこうのかたより） bias berpikir  
+3945. 思考の柔軟性（しこうのじゅうなんせい） fleksibilitas berpikir  
+3946. 思考の深さ（しこうのふかさ） kedalaman berpikir  
+3947. 思考の浅さ（しこうのあささ） dangkal berpikir  
+3948. 思考の整理（しこうのせいり） merapikan pikiran  
+3949. 思考の切り替え（しこうのきりかえ） switch pola pikir  
+3950. 思考の発展（しこうのはってん） perkembangan pemikiran  
+
+3951. 判断（はんだん） penilaian  
+3952. 判断力（はんだんりょく） kemampuan menilai  
+3953. 判断材料（はんだんざいりょう） bahan pertimbangan  
+3954. 判断基準（はんだんきじゅん） standar penilaian  
+3955. 判断の誤り（はんだんのあやまり） kesalahan penilaian  
+3956. 判断の迷い（はんだんのまよい） keraguan menilai  
+3957. 判断の速さ（はんだんのはやさ） kecepatan menilai  
+3958. 判断の正確さ（はんだんのせいかくさ） akurasi penilaian  
+3959. 判断の甘さ（はんだんのあまさ） penilaian longgar  
+3960. 判断の厳しさ（はんだんのきびしさ） penilaian ketat  
+
+3961. 決断（けつだん） keputusan  
+3962. 決断力（けつだんりょく） kemampuan mengambil keputusan  
+3963. 決断の速さ（けつだんのはやさ） kecepatan memutuskan  
+3964. 決断の重さ（けつだんのおもさ） beratnya keputusan  
+3965. 決断の根拠（けつだんのこんきょ） dasar keputusan  
+3966. 決断の理由（けつだんのりゆう） alasan keputusan  
+3967. 決断の背景（けつだんのはいけい） latar belakang keputusan  
+3968. 決断の影響（けつだんのえいきょう） dampak keputusan  
+3969. 決断の結果（けつだんのけっか） hasil keputusan  
+3970. 決断の責任（けつだんのせきにん） tanggung jawab keputusan  
+
+3971. 行動（こうどう） tindakan  
+3972. 行動力（こうどうりょく） kemampuan bertindak  
+3973. 行動計画（こうどうけいかく） action plan  
+3974. 行動指針（こうどうししん） pedoman tindakan  
+3975. 行動習慣（こうどうしゅうかん） kebiasaan tindakan  
+3976. 行動パターン（こうどうパターン） pola tindakan  
+3977. 行動の理由（こうどうのりゆう） alasan bertindak  
+3978. 行動の背景（こうどうのはいけい） latar belakang tindakan  
+3979. 行動の結果（こうどうのけっか） hasil tindakan  
+3980. 行動の改善（こうどうのかいぜん） perbaikan tindakan  
+
+3981. 成長（せいちょう） perkembangan  
+3982. 成長過程（せいちょうかてい） proses perkembangan  
+3983. 成長段階（せいちょうだんかい） tahap perkembangan  
+3984. 成長速度（せいちょうそくど） kecepatan perkembangan  
+3985. 成長の壁（せいちょうのかべ） hambatan perkembangan  
+3986. 成長のチャンス peluang berkembang  
+3987. 成長の証（せいちょうのあかし） bukti perkembangan  
+3988. 成長の実感（せいちょうのじっかん） rasa berkembang  
+3989. 成長の限界（せいちょうのげんかい） batas perkembangan  
+3990. 成長の継続（せいちょうのけいぞく） perkembangan berkelanjutan  
+
+3991. 向上（こうじょう） peningkatan  
+3992. 向上心（こうじょうしん） keinginan berkembang  
+3993. 向上意識（こうじょういしき） kesadaran berkembang  
+3994. 向上の余地（こうじょうのよち） ruang untuk berkembang  
+3995. 向上の機会（こうじょうのきかい） kesempatan berkembang  
+3996. 向上の努力（こうじょうのどりょく） usaha berkembang  
+3997. 向上の成果（こうじょうのせいか） hasil peningkatan  
+3998. 向上の継続（こうじょうのけいぞく） peningkatan berkelanjutan  
+3999. 向上の限界（こうじょうのげんかい） batas peningkatan  
+4000. 向上の証明（こうじょうのしょうめい） bukti peningkatan  
+
